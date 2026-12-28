@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-28T11:23:51+09:00",
+  "last_updated": "2026-12-28T11:29:17+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
@@ -1825,6 +1825,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "6ede4bb21647",
+      "title": "GINGER プレゼントキャンペーン",
+      "date": "2026-12-29",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "18:00",
+      "timezone": "JST",
+      "category": "LOTTERY",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "/\nプレゼントキャンペーン!\n\\\n#八木勇征 さん(#FANTASTICS)のチェキを1名様にプレゼント!\n💬 応募方法\n1 ⃣ @GINGER_magazine をフォロー\n2 ⃣書籍やインタビューの感想をつけて、このポストを引用リポスト\n⏰12月29日(火)18:00まで\n🔗 gingerweb.jp/timeless/perso...",
+      "url": "https://x.com/GINGER_magazine/status/2135661706504253710/photo/1"
+    },
+    {
       "id": "e9fef53492b1",
       "title": "『FANTASTICS 年末ドリームビッグくじ』抽選会オンライン配信",
       "date": "2026-12-29",
@@ -1842,25 +1861,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "2026/12/29(火)17:00〜 YouTube生配信にて当選番号発表",
       "description": "『FANTASTICS 年末ドリームビッグくじ』抽選会オンライン配信。\n日時：2026/12/29(火)17:00〜(YouTube配信)\n配信中に抽選会を行い、当選番号を発表いたします。",
       "url": "https://www.youtube.com/c/FANTASTICSfromEXILETRIBE"
-    },
-    {
-      "id": "6ede4bb21647",
-      "title": "GINGER プレゼントキャンペーン",
-      "date": "2026-12-29",
-      "end_date": "",
-      "start_time": "18:00",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "LOTTERY",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "八木勇征"
-      ],
-      "details": "",
-      "description": "/\nプレゼントキャンペーン!\n\\\n#八木勇征 さん(#FANTASTICS)のチェキを1名様にプレゼント!\n💬 応募方法\n1 ⃣ @GINGER_magazine をフォロー\n2 ⃣書籍やインタビューの感想をつけて、このポストを引用リポスト\n⏰12月29日(火)18:00まで\n🔗 gingerweb.jp/timeless/perso...",
-      "url": "https://x.com/GINGER_magazine/status/2135661706504253710/photo/1"
     },
     {
       "id": "cd6e24eddbab",
@@ -1921,11 +1921,11 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "c82f06599621",
-      "title": "GI プレゼントキャンペーン",
+      "title": "GINGER プレゼントキャンペーン",
       "date": "2026-12-31",
       "end_date": "",
-      "start_time": "18:00",
-      "end_time": "",
+      "start_time": "",
+      "end_time": "18:00",
       "timezone": "JST",
       "category": "LOTTERY",
       "source": "x",

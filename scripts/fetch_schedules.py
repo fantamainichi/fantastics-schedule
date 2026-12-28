@@ -204,7 +204,11 @@ def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], 
         if ("pm" in after or "p.m." in after or "午後" in before or "よる" in before) and hr < 12:
             hr += 12
         if hr <= 29:
-            start_time = f"{hr % 24:02d}:{min1}"
+            t_fmt = f"{hr % 24:02d}:{min1}"
+            if re.match(r"^\s*(?:まで|締切|〆|終了|迄)", after) or re.search(r"[〜~]\s*$", before):
+                end_time = t_fmt
+            else:
+                start_time = t_fmt
     elif m_jp_time:
         period = m_jp_time.group(1) or ""
         hr = int(m_jp_time.group(2))
@@ -1590,10 +1594,17 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
             continue
         if any(k in hay_n for k in ["プレゼントキャンペーン", "応募方法", "チェキプレゼント", "サイン入りチェキ", "プレゼント企画"]):
             ev["category"] = "LOTTERY"
-            m_acc = re.search(r"@([A-Za-z0-9_]+)", hay_n)
-            if "さん" in ev.get("title", "") and "応募方法" in ev.get("title", ""):
-                prefix = m_acc.group(1).replace("_magazine", "").upper() if m_acc else ""
+            m_acc = re.search(r"@([A-Za-z0-9_]{3,})", ev.get("description", "")) or re.search(r"@([A-Za-z0-9_]+)", ev.get("title", ""))
+            if ("さん" in ev.get("title", "") and "応募方法" in ev.get("title", "")) or ev.get("title", "").startswith("GI "):
+                prefix = m_acc.group(1).replace("_magazine", "").upper() if m_acc else "GINGER"
                 ev["title"] = f"{prefix} プレゼントキャンペーン".strip()
+        # 若已有条目的开始时间实际上是截止时间（如「18:00まで / 締切 / 〆」），自动修正为 end_time
+        if ev.get("start_time") and not ev.get("end_time"):
+            st = ev["start_time"]
+            st_short = st.lstrip("0") if st.startswith("0") else st
+            if re.search(rf"(?:{re.escape(st)}|{re.escape(st_short)})\s*(?:まで|締切|〆|終了|迄)", hay_n) or (ev.get("category") == "LOTTERY" and re.search(r"(?:締切|〆|まで)", hay_n)):
+                ev["end_time"] = st
+                ev["start_time"] = ""
 
     # 跨渠道统一去重（标题高度相似 / 包含，或同日同台同档期 -> 只保留 1 条）
     deduped: List[Dict[str, Any]] = []
