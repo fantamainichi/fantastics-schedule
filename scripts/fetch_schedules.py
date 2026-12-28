@@ -56,7 +56,11 @@ def detect_category(text: str) -> str:
         return "RADIO"
     if any(k in t for k in ["DAYDAY", "Mステ", "ミュージックステーション", "CDTV", "ジョブチューン", "有吉ゼミ", "ファンタスティックPARK"]):
         return "TV"
-    if any(k in t for k in ["抽選", "先行受付", "先行抽選", "チケットトレード", "エントリー受付", "当落", "シリアル応募", "観覧募集"]):
+    if any(k in t for k in [
+        "抽選", "先行受付", "先行抽選", "チケットトレード", "エントリー受付", "当落", "シリアル応募", "観覧募集",
+        "プレゼントキャンペーン", "応募方法", "フォロー&リポスト", "フォロー＆リポスト", "フォロー&RP", "フォロー＆RP",
+        "チェキプレゼント", "サイン入りチェキ", "サイン入りポラ", "プレゼント企画"
+    ]):
         return "LOTTERY"
     # 物贩 / 周边 / PHOTO贩售 / 扭蛋 / POP-UP / ETS 线上贩售优先于 LIVE / EVENT / MAGAZINE（排除“番組グッズプレ”这类抽奖赠品）
     t_no_giveaway = t.replace("グッズプレ", "")
@@ -101,7 +105,15 @@ def detect_category(text: str) -> str:
     return "OTHER"
 
 
-NOISE_KEYWORDS = ["お譲り", "譲ります", "求めています", "チケット譲", "同行者募集", "交換希望", "定価以下"]
+NOISE_KEYWORDS = [
+    "お譲り", "譲ります", "求めています", "チケット譲", "同行者募集", "交換希望", "定価以下",
+    "時間帯別にまと", "出演情報を時間帯別", "セトリまとめ", "タイムテーブルまとめ", "見逃し配信まとめ",
+]
+
+# 已确认完结的日剧（剧名关键词 -> 最终话日期），防止跨月旧汇总页重复展开到下季度
+ENDED_DRAMAS = {
+    "ダウト": "2026-12-24",
+}
 
 
 def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], str, str, str]:
@@ -1459,6 +1471,13 @@ def is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
         for q in qb:
             if q in na:
                 return True
+        # 同日且起止时间完全一致（如 17:30~22:54）且标题存在 >=6 字连续公共子串（如「今年イチバン聴いた歌」）视为同一事件
+        if a.get("start_time") and a.get("start_time") == b.get("start_time"):
+            same_end = (not a.get("end_time") and not b.get("end_time")) or (a.get("end_time") == b.get("end_time"))
+            if same_end:
+                lcs = SequenceMatcher(None, na, nb).find_longest_match(0, len(na), 0, len(nb))
+                if lcs.size >= 6:
+                    return True
     if a.get("category") in ("TV", "RADIO") and a.get("category") == b.get("category"):
         if a.get("venue") and a.get("venue") == b.get("venue"):
             ta = time_to_minutes(a.get("start_time", ""))
@@ -1475,9 +1494,11 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
 
     existing_events: List[Dict[str, Any]] = []
     excluded_ids: set = set()
+    persisted_ended_dramas: Dict[str, str] = {}
     if json_path.exists():
         old = json.loads(json_path.read_text(encoding="utf-8"))
         excluded_ids = set(old.get("excluded_ids", []))
+        persisted_ended_dramas = dict(old.get("ended_dramas", {}))
         if not old.get("is_demo_data", False):
             existing_events = old.get("events", [])
 
@@ -1496,9 +1517,13 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
 
     # 电视剧 (DRAMA) 规则：
     # 1) 不设为 90 天连续跨日 end_date，改为按“每周固定星期几”播出一季（约 11 集）；
-    # 2) 若检测到某部剧在某日标注了「最終話 / 最終回」，自动截断该日期之后所有自动展开的集数。
-    drama_final_dates: Dict[str, str] = {}
-    for ev in merged.values():
+    # 2) 一旦在任意一次抓取中检测到某部剧的「最終話 / 最終回」，永久记录到 schedules.json 的 ended_dramas，以后永不复活。
+    drama_final_dates: Dict[str, str] = {norm_for_compare(k): v for k, v in ENDED_DRAMAS.items()}
+    for k, v in persisted_ended_dramas.items():
+        nk = norm_for_compare(k)
+        if nk and (nk not in drama_final_dates or v < drama_final_dates[nk]):
+            drama_final_dates[nk] = v
+    for ev in list(merged.values()) + list(new_events):
         hay = f"{ev.get('title', '')} {ev.get('details', '')} {ev.get('description', '')}"
         if any(k in hay for k in ["最終話", "最終回"]) and ev.get("date"):
             for q in extract_core_quotes(ev.get("title", "")):
@@ -1556,6 +1581,20 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
             if 0 < len(found_m) < 8 and not any(k in hay for k in ["出演:FANTASTICS", "出演：FANTASTICS", "FANTASTICS（全員）", "FANTASTICS全員", "FANTASTICSメンバー"]):
                 ev["members"] = found_m
 
+    # 清理噪音总结帖（如「時間帯別にまと」）并重新校准抽奖活动（プレゼントキャンペーン -> LOTTERY）
+    for eid in list(merged.keys()):
+        ev = merged[eid]
+        hay_n = f"{ev.get('title', '')} {ev.get('description', '')}"
+        if any(nk in hay_n for nk in NOISE_KEYWORDS):
+            del merged[eid]
+            continue
+        if any(k in hay_n for k in ["プレゼントキャンペーン", "応募方法", "チェキプレゼント", "サイン入りチェキ", "プレゼント企画"]):
+            ev["category"] = "LOTTERY"
+            m_acc = re.search(r"@([A-Za-z0-9_]+)", hay_n)
+            if "さん" in ev.get("title", "") and "応募方法" in ev.get("title", ""):
+                prefix = m_acc.group(1).replace("_magazine", "").upper() if m_acc else ""
+                ev["title"] = f"{prefix} プレゼントキャンペーン".strip()
+
     # 跨渠道统一去重（标题高度相似 / 包含，或同日同台同档期 -> 只保留 1 条）
     deduped: List[Dict[str, Any]] = []
     for ev in merged.values():
@@ -1575,6 +1614,7 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
         "last_updated": datetime.now(JST).isoformat(timespec="seconds"),
         "is_demo_data": False,
         "excluded_ids": sorted(excluded_ids),
+        "ended_dramas": dict(sorted(drama_final_dates.items())),
         "events": sorted_events,
     }
     json_str = json.dumps(payload, ensure_ascii=False, indent=2)

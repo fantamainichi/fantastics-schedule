@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-28T11:23:38+09:00",
+  "last_updated": "2026-12-28T11:23:40+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
@@ -14,6 +14,9 @@ window.FANTASTICS_SCHEDULES = {
     "de9659eb82f3",
     "deaadd8668fe"
   ],
+  "ended_dramas": {
+    "ダウト": "2026-12-24"
+  },
   "events": [
     {
       "id": "2afd46bb5f8c",
@@ -1784,25 +1787,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "67c46016dd23",
-      "title": "【保存版】今年イチバン聴いた歌2026 豪華アーティスト全33組の出演情報を時間帯別にまと...",
-      "date": "2026-12-28",
-      "end_date": "",
-      "start_time": "17:30",
-      "end_time": "22:54",
-      "timezone": "JST",
-      "category": "OTHER",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "全員"
-      ],
-      "details": "豪華アーティスト全33組の出演情報を時間帯別にまとめました! / ■17時台 / ■18時台",
-      "description": "【保存版】今年イチバン聴いた歌2026\n豪華アーティスト全33組の出演情報を時間帯別にまとめました!\n📺 12/28(月) 17:30〜22:54\nMC:岡田准一・上白石萌音\n■17時台\n大森元貴、FANTASTICS、マルシィ、龍宮城 ほか\n■18時台\nINI、 LOVE、&TEAM、timelesz、FRUITS ZIPPER、CUTIE STREET ほか",
-      "url": "https://x.com/coin48648117/status/2137315086985285654"
-    },
-    {
       "id": "e79b2808e05b",
       "title": "YAMASHO",
       "date": "2026-12-28",
@@ -1861,13 +1845,13 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "6ede4bb21647",
-      "title": "プレゼントキャンペーン!  さん( 💬 応募方法 1 ⃣ @GINGER_magazine...",
+      "title": "GINGER プレゼントキャンペーン",
       "date": "2026-12-29",
       "end_date": "",
       "start_time": "18:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "MAGAZINE",
+      "category": "LOTTERY",
       "source": "x",
       "source_handle": "X Tag检索",
       "venue": "",
@@ -1936,34 +1920,14 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
-      "id": "c24007cb6586",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2026-12-31",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "c82f06599621",
-      "title": "プレゼントキャンペーン!  さん  さん  さん  さん ( 💬 応募方法 1 ⃣ @GI...",
+      "title": "GI プレゼントキャンペーン",
       "date": "2026-12-31",
       "end_date": "",
       "start_time": "18:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "MAGAZINE",
+      "category": "LOTTERY",
       "source": "x",
       "source_handle": "X Tag检索",
       "venue": "",
@@ -2245,26 +2209,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/Artist/index/168"
     },
     {
-      "id": "3af96f00e684",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-01-07",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "bb908f451cae",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-01-08",
@@ -2493,26 +2437,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.fujitv.co.jp/aimai-bengoshi/"
     },
     {
-      "id": "389640a38016",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-01-14",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "961594229108",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-01-15",
@@ -2739,26 +2663,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演：FANTASTICS",
       "description": "『超英雄祭 ALL HEROES LIVE & SHOW 2027』\n出演：FANTASTICS",
       "url": "https://www.tv-asahi.co.jp/my-th/eiyusai2027/"
-    },
-    {
-      "id": "424d66bd22d1",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-01-21",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "47e4f1312027",
@@ -3084,26 +2988,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.fujitv.co.jp/aimai-bengoshi/"
     },
     {
-      "id": "d222ea0a9307",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-01-28",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "086c193b0038",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-01-29",
@@ -3313,26 +3197,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "e4daf897f47a",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-02-04",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "5e1da6235414",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-02-05",
@@ -3523,26 +3387,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.fujitv.co.jp/aimai-bengoshi/"
     },
     {
-      "id": "bca36f5d4530",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-02-11",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "8270c691aa0f",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-02-12",
@@ -3731,26 +3575,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演：八木勇征 ・每周固定播出（第6周 / 共一季）",
       "description": "フジテレビ『あいまい弁護士 相原舞』\n出演：八木勇征",
       "url": "https://www.fujitv.co.jp/aimai-bengoshi/"
-    },
-    {
-      "id": "2376dcfb2b45",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-02-18",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "3e444bfad50c",
@@ -3981,26 +3805,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.fujitv.co.jp/aimai-bengoshi/"
     },
     {
-      "id": "bec37ee8ef72",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-02-25",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
       "id": "deccc7dd6442",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-02-26",
@@ -4207,26 +4011,6 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "毎月4日発売（自动展开至 2027 年）",
       "description": "【雑誌連載】\n毎月4日発売\n『日経エンタテインメント!』\n「The Only One ~with entertainment!」\n掲載:八木勇征",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "581162c24997",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-03-04",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -4475,26 +4259,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "HAPPY BIRTHDAY 瀬口黎弥",
       "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-03-11"
-    },
-    {
-      "id": "97a3d58e6808",
-      "title": "読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』",
-      "date": "2027-03-11",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "DRAMA",
-      "source": "official",
-      "source_handle": "EXILE TRIBE mobile",
-      "venue": "日本テレビ",
-      "members": [
-        "佐藤大樹",
-        "木村慧人"
-      ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "毎週木曜日23:59~24:54\n読売テレビ・日本テレビ系プラチナイト 木曜ドラマ『ダウト -15年目の復讐-』\n出演:佐藤大樹、木村慧人",
-      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "512b9405b9a0",
