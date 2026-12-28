@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-28T11:23:40+09:00",
+  "last_updated": "2026-12-28T11:23:51+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
