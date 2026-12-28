@@ -73,14 +73,14 @@ def detect_category(text: str) -> str:
         return "GOODS"
     if any(k in t for k in ["HAPPY BIRTHDAY", "誕生日", "デビュー日", "FANTARO DAY", "結成記念日"]):
         return "ANNIVERSARY"
-    # 明确为线上报道/采访文章（如「記事を読む」「レポート記事」）优先判为 WEB，避免因标题提到「発表会」「展覧会」被误判为线下 EVENT
-    if any(k in t for k in ["記事を読む", "記事はこちら", "インタビュー記事", "レポート記事", "レポ公開", "WEB記事"]):
+    # 明确为线上报道/采访文章/点播直播配信优先判为 WEB，避免被判为 EVENT 或唱片 RELEASE
+    if any(k in t for k in ["記事を読む", "記事はこちら", "インタビュー記事", "レポート記事", "レポ公開", "WEB記事", "オンデマンド配信", "ライブ配信", "見逃し配信", "TELASA配信"]):
         return "WEB"
-    # 先行试映会、制作发表会、发售纪念活动、写真展等优先判为 EVENT（避免因正文提到ドラマ/発売被误判）
-    if any(k in t for k in ["試写会", "制作発表", "発表会", "リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー", "点灯式", "公開収録", "公開録音"]):
+    # 先行试映会、制作发表会、发售纪念活动、写真展、FC活动等优先判为 EVENT
+    if any(k in t for k in ["試写会", "制作発表", "発表会", "リリースイベント", "発売記念イベント", "写真展", "展覧会", "展示", "ハイタッチ", "お渡し会", "舞台挨拶", "トークショー", "点灯式", "公開収録", "公開録音", "FAN CLUB EVENT", "FANTIME"]):
         return "EVENT"
     # 杂志/封面/几月号优先判为 MAGAZINE（避免因正文含「発売」被判为唱片 RELEASE）
-    if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "バックカバー", "巻頭", "巻末", "月号", "合併号", "増刊", "写真集", "BOOKS", "GL-9", "B-PASS", "BPASS", "JUNON", "ANAN", "PASH", "サンデー毎日"]):
+    if any(k in t for k in ["MAGAZINE", "雑誌", "表紙", "バックカバー", "巻頭", "巻末", "月号", "合併号", "増刊", "写真集", "BOOKS", "GL-9", "B-PASS", "BPASS", "JUNON", "ANAN", "PASH", "サンデー毎日", "BARFOUT", "GOETHE", "FLIX", "フリックス"]):
         return "MAGAZINE"
     if any(k in t for k in ["DVD/BLU-RAY", "BLU-RAY", "LIVE DVD", "NEW SINGLE", "NEW ALBUM"]):
         return "RELEASE"
@@ -108,7 +108,26 @@ def detect_category(text: str) -> str:
 NOISE_KEYWORDS = [
     "お譲り", "譲ります", "求めています", "チケット譲", "同行者募集", "交換希望", "定価以下",
     "時間帯別にまと", "出演情報を時間帯別", "セトリまとめ", "タイムテーブルまとめ", "見逃し配信まとめ",
+    "無料トライアル", "円分オトク", "渋谷愛ビジョン", "だジョン",
 ]
+
+SOLO_ACCOUNT_MEMBER = {
+    "@sekai_official_": "世界",
+    "@taiki__official": "佐藤大樹",
+    "@yuseiyagi_YY": "八木勇征",
+    "@nakajima_1st": "中島颯太",
+}
+
+
+def is_noise_post(text: str) -> bool:
+    norm = unicodedata.normalize("NFKC", text)
+    if any(nk in norm for nk in NOISE_KEYWORDS):
+        return True
+    # 过滤末尾单独一行写 AD / PR 的联盟营销推广帖
+    lines = [ln.strip() for ln in norm.splitlines() if ln.strip()]
+    if lines and lines[-1] in ("AD", "PR", "#PR", "広告"):
+        return True
+    return False
 
 # 已确认完结的日剧（剧名关键词 -> 最终话日期），防止跨月旧汇总页重复展开到下季度
 ENDED_DRAMAS = {
@@ -184,13 +203,19 @@ def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], 
         if not date_str:
             return None, "", "", ""
 
-    # 提取时间：20:00〜21:30 / 20:00 / よる8時
+    # 提取时间：优先取「開演 HH:MM」/「HH:MM 開演」，并剔除推文末尾孤立的发帖时间戳（如 \n10:23$）
+    time_text = re.sub(r"\n\s*\d{1,2}:\d{2}\s*$", "", text)
     start_time, end_time = "", ""
-    m_range = re.search(r"(\d{1,2}:\d{2})\s*[〜~\-−–]\s*(\d{1,2}:\d{2})", text)
-    m_single = re.search(r"(?<!\d)(\d{1,2}:\d{2})(?!\d)", text)
-    m_jp_time = re.search(r"(午前|午後|よる|あさ|ひる|深夜)?\s*(\d{1,2})\s*時\s*(\d{1,2})?\s*分?", text)
+    m_kaien = re.search(r"開演\s*(\d{1,2}:\d{2})|(\d{1,2}:\d{2})\s*開演", time_text)
+    m_range = re.search(r"(\d{1,2}:\d{2})\s*[〜~\-−–]\s*(\d{1,2}:\d{2})", time_text)
+    m_single = re.search(r"(?<!\d)(\d{1,2}:\d{2})(?!\d)", time_text)
+    m_jp_time = re.search(r"(午前|午後|よる|あさ|ひる|深夜)?\s*(\d{1,2})\s*時\s*(\d{1,2})?\s*分?", time_text)
 
-    if m_range:
+    if m_kaien:
+        kt = m_kaien.group(1) or m_kaien.group(2)
+        kh, km = kt.split(":")
+        start_time = f"{int(kh):02d}:{km}"
+    elif m_range:
         h1, min1 = m_range.group(1).split(":")
         h2, min2 = m_range.group(2).split(":")
         start_time = f"{int(h1):02d}:{min1}"
@@ -199,8 +224,8 @@ def parse_jp_datetime(text: str, fallback_dt: datetime) -> Tuple[Optional[str], 
         h1, min1 = m_single.group(1).split(":")
         hr = int(h1)
         # 检查是否有 PM / p.m. / 午後
-        after = text[m_single.end():m_single.end() + 8].lower()
-        before = text[max(0, m_single.start() - 6):m_single.start()].lower()
+        after = time_text[m_single.end():m_single.end() + 8].lower()
+        before = time_text[max(0, m_single.start() - 6):m_single.start()].lower()
         if ("pm" in after or "p.m." in after or "午後" in before or "よる" in before) and hr < 12:
             hr += 12
         if hr <= 29:
@@ -266,6 +291,20 @@ def detect_venue(text: str) -> str:
     return ""
 
 
+def strip_symbols_and_urls(s: str) -> str:
+    """清除标题中的所有制表框线、装饰符号、Emoji、短链残片与多余空格（保留 ★ 用于官方公演名）。"""
+    t = unicodedata.normalize("NFKC", s)
+    t = re.sub(r"https?://\S+", " ", t)
+    t = re.sub(r"\b[a-zA-Z0-9\-]+\.(?:jp|com|co\.jp|net|asia|be|gd|to|amazon)(?:/\S*)?", " ", t)
+    # 清除制表符框线 ┌┐└┘、几何符号 🔹▪▶⏬、常见 Emoji 区间
+    t = re.sub(r"[\u2500-\u257f\u2580-\u25ff\u2610-\u27bf\U0001f000-\U0001faff\ufe0f\u20e3]+", " ", t)
+    t = re.sub(r"[⋱⋰⊹┈━─＝=☆♪]+", " ", t)
+    t = re.sub(r"\bAmazon\b", " ", t, flags=re.IGNORECASE)
+    t = t.replace("HiGH_LOW", "HiGH&LOW")
+    t = re.sub(r"[\(（]\s*[\)）]", "", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def clean_x_noise(text: str, keep_newlines: bool = False) -> str:
     t = unicodedata.normalize("NFKC", text)
     # 去掉 X 界面提示与装饰线
@@ -273,7 +312,8 @@ def clean_x_noise(text: str, keep_newlines: bool = False) -> str:
     for noise in ["Translated from Japanese", "Show original", "Show more", "日本語から翻訳", "原文を表示", "さらに表示"]:
         t = t.replace(noise, "")
     t = re.sub(r"https?://\S+", "", t)
-    t = re.sub(r"[⋱⋰⊹┈━─＝=★☆♪🎵🗓️✨😃☺️🎧✔︎📢📣🎪⚠️]+", " ", t)
+    t = re.sub(r"\b[a-zA-Z0-9\-]+\.(?:jp|com|co\.jp|net|asia|be|gd|to)/\S*", "", t)
+    t = re.sub(r"[\u2500-\u257f\u2580-\u25ff\u2600-\u27bf\U0001f000-\U0001faff\ufe0f\u20e3⋱⋰⊹┈━─＝=♪]+", " ", t)
     if keep_newlines:
         lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in t.splitlines()]
         return "\n".join([ln for ln in lines if ln])
@@ -288,7 +328,7 @@ def extract_key_details(text: str, title: str) -> str:
         if ln.startswith("#") or ln == title:
             continue
         if any(k in ln for k in ["時台", "時から", "出演", "ゲスト", "コラボ", "歌唱", "放送", "発売", "配信", "開場", "開演"]):
-            clean_ln = re.sub(r"^⏰\s*", "", ln).strip()
+            clean_ln = strip_symbols_and_urls(ln)
             if clean_ln and clean_ln not in picked:
                 picked.append(clean_ln)
         if len(picked) >= 3:
@@ -296,82 +336,154 @@ def extract_key_details(text: str, title: str) -> str:
     return " / ".join(picked)
 
 
+def extract_magazine_title(text: str) -> Optional[str]:
+    """专门提取干净的杂志标题（如 『GOETHE 3月号』、『BARFOUT!』、『サンデー毎日 2027年1/17・24合併号』）。"""
+    norm = strip_symbols_and_urls(text)
+    # 1. 书名号内明确含有 月号 / 合併号 / 増刊 / 号 / 知名杂志名
+    for m in re.finditer(r"[『「]([^』」]{2,45})[』」]", norm):
+        inner = m.group(1).strip()
+        if any(k in inner.upper() for k in ["号", "MAGAZINE", "ANAN", "JUNON", "PASH", "GOETHE", "BARFOUT", "B-PASS", "BPASS", "FLIX", "フリックス", "サンデー毎日", "+ACT", "日経エンタ"]):
+            # 检查书名号后面紧跟的刊号（如 『anan』2026/12/09号 No.2522増刊）
+            tail = norm[m.end():m.end() + 35].strip()
+            m_tail = re.match(r"^((?:20\d{2}[年/])?\d{1,2}(?:[/・･]\d{1,2})?(?:月|合併|増刊)?号(?:\s*No\.\d+\s*増刊)?(?:\s*スペシャルエディション)?)", tail)
+            if m_tail:
+                return f"『{inner}』{m_tail.group(1).strip()}"
+            return f"『{inner}』"
+    # 2. 无书名号时匹配「雑誌名 + (202X年)?X月号/合併号」
+    m_issue = re.search(r"([A-Za-z0-9\-\+!]+|[ァ-ヶー・]{2,15}|サンデー毎日|日経エンタテインメント!?)\s*((?:20\d{2}\s*[年/]\s*)?\d{1,2}(?:[/・･]\d{1,2})?\s*(?:月|合併|増刊)?号)", norm)
+    if m_issue:
+        mag_name = m_issue.group(1).strip()
+        issue_part = re.sub(r"\s+", "", m_issue.group(2))
+        return f"『{mag_name} {issue_part}』"
+    # 3. 已知杂志名兜底（如 BARFOUT! 12月25日発売）
+    for known in ["BARFOUT!", "GOETHE", "B-PASS", "JUNON", "anan", "PASH!", "FLIX", "フリックス", "+act.", "サンデー毎日"]:
+        if known.upper() in norm.upper():
+            return f"『{known}』"
+    return None
+
+
+GENERIC_QUOTE_RE = re.compile(r"^[『「](?:全\d+話|最終話|最終回|前編|後編|生放送|生出演|第\d+話|一部|二部)[』」]$")
+
+
 def extract_clean_title(text: str, members: List[str]) -> str:
-    lines = clean_x_noise(text, keep_newlines=True).splitlines()
-    # 过滤掉纯标签行、日期/会场行、\本日開催/ 这类装饰头
+    raw_lines = clean_x_noise(text, keep_newlines=True).splitlines()
     content_lines: List[str] = []
-    for ln in lines:
-        s = ln.strip()
+    subject_tags: List[str] = []
+
+    for ln in raw_lines:
+        s = strip_symbols_and_urls(ln)
         if not s:
             continue
-        if re.match(r"^[\\／/]+$", s) or re.match(r"^[\\／/].*[\\／/]$", s):
+        if re.match(r"^[\\／/|+]+$", s) or re.match(r"^[\\／/].*[\\／/]$", s):
             continue
-        if re.match(r"^(?:日時|時間|会場|場所|出演|詳細)\s*[:：]", s):
+        if re.match(r"^(?:日時|時間|会場|場所|出演|詳細|期間|販売期間|応募方法|締切)\s*[:：]?", s) and len(s) < 30:
             continue
-        if all(part.startswith("#") for part in s.split()):
+        parts = s.split()
+        if parts and all(p.startswith("#") or p.startswith("@") for p in parts):
+            for p in parts:
+                if p.startswith("#"):
+                    tg = p.lstrip("#")
+                    if tg.upper() not in {g.upper() for g in GENERIC_HASHTAGS} and tg not in members:
+                        subject_tags.append(tg)
             continue
-        content_lines.append(s)
+        # 行内 #标签 保留文字本身（去掉 #），去掉末尾纯宣传标签串
+        s_inline = re.sub(r"#([^\s#]+)", r"\1", s)
+        s_inline = re.sub(r"@\w+", "", s_inline).strip()
+        if s_inline:
+            content_lines.append(s_inline)
 
-    # 0. 特殊场景优先：广播 【...】 标题 / 屋外广告 / 演唱会DVD
-    joined_norm = clean_x_noise(text)
-    if detect_category(joined_norm) == "RADIO":
+    joined_norm = strip_symbols_and_urls(clean_x_noise(text))
+    cat = detect_category(text)
+
+    # 0. 特殊分类优先：广播 / 抽奖 / 杂志 / 屋外广告 / 演唱会DVD / EC物贩
+    if cat == "RADIO":
         m_radio_hdr = re.search(r"【([^】]{4,60})】", joined_norm)
         if m_radio_hdr and not any(g in m_radio_hdr.group(1) for g in ["お知らせ", "出演情報", "放送情報", "ラジオ"]):
             return m_radio_hdr.group(1).strip()
+    if cat == "LOTTERY" and any(k in joined_norm for k in ["プレゼントキャンペーン", "チェキ", "応募方法"]):
+        m_acc = re.search(r"@([A-Za-z0-9_]{3,})", text)
+        prefix = m_acc.group(1).replace("_magazine", "").upper() if m_acc else ""
+        return f"{prefix} プレゼントキャンペーン".strip()
+    if cat == "MAGAZINE":
+        mag_t = extract_magazine_title(text)
+        if mag_t:
+            return mag_t
     if "屋外広告" in joined_norm and "Spotify" in joined_norm:
         m_ep = re.search(r"(1st\s*EP\s*[『「][^』」]+[』」])", joined_norm)
         return f"Spotify屋外広告 {m_ep.group(1)}" if m_ep else "Spotify屋外広告"
-    if "DVD/Blu-ray" in joined_norm and "LIVE TOUR" in joined_norm:
-        m_tour = re.search(r'(DVD/Blu-ray[^\n]*?\s+FANTASTICS LIVE TOUR\s+\d{4}\s+["“][^"”]+["”])', joined_norm)
-        if m_tour:
-            return m_tour.group(1).strip()
+    if "EC販売" in joined_norm or "事後販売" in joined_norm:
+        for ln in content_lines:
+            if any(k in ln for k in ["MUSEUM", "POP-UP", "POPUP", "写真展", "LIVE", "TOUR"]) and "販売" not in ln:
+                return f"『{ln.strip('『』「」 ')}』グッズEC販売"
 
-    # 1. 如果有包含 『...』 或 「...」 的行，保留完整活动名（如 1st EP「Puzzle」発売記念 スペシャルリリースイベント）
+    # 1. 包含 『...』 或 「...」 的行（跳过仅含「全50話」「前編」等通用词的括号）
     for idx, ln in enumerate(content_lines):
-        if re.search(r"[『「][^』」]{2,45}[』」]", ln):
-            title = re.sub(r"#\S+\s*", "", ln).strip()
-            # 如果下一行是 "スペシャルリリースイベント" / "先行試写会&制作発表" 这类续行，拼在一起
-            if idx + 1 < len(content_lines) and any(k in content_lines[idx + 1] for k in ["イベント", "ライブ", "ツアー", "公演", "試写会", "制作発表", "発表会"]):
-                next_ln = re.sub(r"(?:#\S+\s*|開催決定!?)", "", content_lines[idx + 1]).strip()
+        quotes = re.findall(r"[『「][^』」]{2,45}[』」]", ln)
+        if quotes:
+            if all(GENERIC_QUOTE_RE.match(q) for q in quotes):
+                # 如「全50話」を25時間OA -> 拼上前面的主剧名（如 仮面ライダーガヴ）
+                prefix_subj = subject_tags[0] if subject_tags else (content_lines[0] if idx > 0 else "")
+                if prefix_subj and prefix_subj not in ln:
+                    return f"『{prefix_subj}』{ln}"
+                continue
+            title = re.sub(r"(?:決定!!?|開催決定!!?)$", "", ln).strip()
+            if idx + 1 < len(content_lines) and any(k in content_lines[idx + 1] for k in ["イベント", "ライブ", "ツアー", "公演", "試写会", "制作発表", "発表会", "PHOTO販売", "PHOTO発売"]):
+                next_ln = re.sub(r"(?:開催決定!!?|決定!!?)", "", content_lines[idx + 1]).strip()
                 if next_ln and len(title) + len(next_ln) <= 65:
                     title = f"{title} {next_ln}"
             if len(title) >= 4:
                 return title
 
-    cleaned = " ".join(content_lines) if content_lines else clean_x_noise(text)
-    # 2. 其次提取有效话题标签（如 #ジョブチューン -> ジョブチューン）
-    tags = re.findall(r"#([^\s#()（）]+)", clean_x_noise(text))
-    for tag in tags:
-        if tag.upper() not in {g.upper() for g in GENERIC_HASHTAGS} and tag not in members:
-            return tag
+    # 2. 优先从正文中挑选包含明确活动/节目/作品名的核心行（避免退化为 #dive813 / #YAMASHO 这类缩写标签）
+    for idx, ln in enumerate(content_lines):
+        if re.match(r"^(?:\d{1,2}[月/\.]\d{1,2}|\d{4}[年/]|本日|明日|今夜|毎週)", ln):
+            continue
+        if any(k in ln for k in ["公開収録", "イベント", "POP-UP", "POPUP", "オンデマンド配信", "ライブ配信", "生配信", "インスタライブ", "フェス", "超英雄祭"]) or re.search(r"[A-Z]{3,}(?:\s+[A-Z0-9&]+)+", ln):
+            # 若同一作品在后面还有更完整的「オンデマンド配信」行，优先取后面那处
+            if ln.endswith("で") and idx + 1 < len(content_lines):
+                continue
+            title = re.sub(r"(?:開催決定!!?|決定!!?|スタート!?|は\d{1,2}/\d{1,2}.*|\s*が\s*)$", "", ln).strip()
+            if idx + 1 < len(content_lines) and any(k in content_lines[idx + 1] for k in ["オンデマンド配信", "ライブ配信", "公開収録", "新作発表", "作品発表"]):
+                nxt = re.sub(r"(?:は\d{1,2}/\d{1,2}.*|スタート!?|に向け.*)$", "", content_lines[idx + 1]).strip()
+                if nxt and nxt not in title and len(title) + len(nxt) <= 60:
+                    title = f"{title} {nxt}"
+            if len(title) >= 4:
+                return title
 
-    # 3. 兜底：去掉标签，取核心短句
-    no_tags = re.sub(r"#\S+", "", cleaned).strip()
-    if len(no_tags) > 48:
-        no_tags = no_tags[:45] + "..."
-    return no_tags or cleaned[:45]
+    # 3. 其次提取有效主题标签
+    if subject_tags:
+        return subject_tags[0]
+
+    # 4. 兜底：取第一行有效正文并清理日期前缀
+    cleaned = content_lines[0] if content_lines else joined_norm
+    cleaned = re.sub(r"^\d{1,2}/\d{1,2}\([^)]+\)\s*(?:\d{1,2}:\d{2}[~〜]\d{1,2}:\d{2})?\s*", "", cleaned).strip()
+    if len(cleaned) > 52:
+        cleaned = cleaned[:50].rstrip()
+    return cleaned
 
 
-def format_unified_title(title: str, venue: str, raw_text: str = "") -> str:
-    """统一标题格式为：电视台/电台/主办方/出版社『活动名』 #期号（如有）"""
-    t = title.strip()
+def format_unified_title(title: str, venue: str, raw_text: str = "", category: str = "") -> str:
+    """统一标题格式：清理杂乱符号与日期前缀，仅在合适分类下补充主办方/电视台前缀。"""
+    t = strip_symbols_and_urls(title)
+    # 去掉开头的日期时间前缀，如 12/11(金)17:05~19:00
+    t = re.sub(r"^(?:20\d{2}/)?\d{1,2}/\d{1,2}\s*\([^)]+\)\s*(?:\d{1,2}:\d{2}\s*[~〜\-]\s*(?:\d{1,2}:\d{2})?)?\s*", "", t).strip()
+    t = re.sub(r"^\d{1,2}:\d{2}\s*[~〜]\s*", "", t).strip()
     if not t:
         return t
 
-    # 如果标题仅被 「...」 包裹且没有 『...』，统一外层为 『...』
     if t.startswith("「") and t.endswith("」") and "『" not in t:
         t = f"『{t[1:-1].strip()}』"
 
-    # 若未包含主办方/电视台/电台前缀且已识别出 venue，则自动补在最前面
-    if venue:
+    # 杂志(MAGAZINE)、纪念日(ANNIVERSARY)、抽选(LOTTERY) 不拼接场馆名（防止出现 東京ドーム『フリックス』）
+    cat = category or detect_category(f"{t} {raw_text}")
+    if venue and cat not in ("MAGAZINE", "ANNIVERSARY", "LOTTERY"):
         v_short = venue.split("/")[0].strip()
         if v_short and v_short.lower() not in t.lower():
             if "『" in t or "「" in t or t.startswith("【"):
-                t = f"{v_short}{t}"
+                t = f"{v_short} {t}" if v_short.isascii() and t[0].isalnum() else f"{v_short}{t}"
             else:
                 t = f"{v_short}『{t}』"
 
-    # 若原文有期号（如 #422、vol.12、第3回），补充在末尾
     norm_raw = unicodedata.normalize("NFKC", raw_text or "")
     m_ep_num = re.search(r"(?<![A-Za-z0-9])(#\d{1,4})\b", norm_raw)
     if m_ep_num and m_ep_num.group(1) not in t:
@@ -514,9 +626,9 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
             continue
 
         text_norm = unicodedata.normalize("NFKC", text)
+        if is_noise_post(text_norm):
+            continue
         if source_handle == "X Tag检索":
-            if any(nk in text_norm for nk in NOISE_KEYWORDS):
-                continue
             if not is_fantastics_related(text_norm, members):
                 continue
         elif require_fantastics and not is_fantastics_related(text_norm, members):
@@ -554,8 +666,15 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
             base_date = header_date or date_str
             for blk in time_blocks[1:]:
                 _, _, b_start, b_end = parse_jp_datetime(blk, fallback_dt or now_jst)
-                b_venue = detect_venue(blk)
-                b_title = format_unified_title(extract_clean_title(blk, members), b_venue, blk)
+                b_cat = detect_category(blk)
+                b_venue = "" if b_cat in ("MAGAZINE", "ANNIVERSARY", "LOTTERY") else detect_venue(blk)
+                b_title = format_unified_title(extract_clean_title(blk, members), b_venue, blk, b_cat)
+                # 跳过无具体节目名的残缺碎片（如仅剩「出演」）
+                if re.sub(r"[\s出演生放送:~〜0-9]", "", b_title) == "":
+                    continue
+                b_mems = detect_members(blk, members)
+                if b_mems == ["全員"] and source_handle in SOLO_ACCOUNT_MEMBER and "FANTASTICS" not in blk.upper():
+                    b_mems = [SOLO_ACCOUNT_MEMBER[source_handle]]
                 events.append({
                     "id": make_event_id("x", base_date, f"{b_start}|{b_title}"),
                     "title": b_title,
@@ -564,20 +683,26 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
                     "start_time": b_start,
                     "end_time": b_end,
                     "timezone": "JST",
-                    "category": detect_category(blk),
+                    "category": b_cat,
                     "source": "x",
                     "source_handle": source_handle,
                     "venue": b_venue,
-                    "members": detect_members(blk, members),
+                    "members": b_mems,
                     "details": "",
                     "description": clean_x_noise(blk, keep_newlines=True)[:300],
                     "url": tweet_url or default_url,
                 })
             continue
 
+        ev_cat = detect_category(text_norm)
         raw_title = extract_clean_title(text_norm, members)
-        ev_venue = detect_venue(text_norm)
-        clean_title = format_unified_title(raw_title, ev_venue, text_norm)
+        ev_venue = "" if ev_cat in ("MAGAZINE", "ANNIVERSARY", "LOTTERY") else detect_venue(text_norm)
+        clean_title = format_unified_title(raw_title, ev_venue, text_norm, ev_cat)
+        if re.sub(r"[\s出演生放送:~〜0-9]", "", clean_title) == "":
+            continue
+        ev_mems = detect_members(text_norm, members)
+        if ev_mems == ["全員"] and source_handle in SOLO_ACCOUNT_MEMBER and "FANTASTICS" not in text_norm.upper():
+            ev_mems = [SOLO_ACCOUNT_MEMBER[source_handle]]
         events.append({
             "id": make_event_id("x", date_str, text_norm),
             "title": clean_title,
@@ -586,11 +711,11 @@ def extract_x_tweets_from_page(page, source_handle: str, members: List[str], lim
             "start_time": start_time,
             "end_time": end_time,
             "timezone": "JST",
-            "category": detect_category(text_norm),
+            "category": ev_cat,
             "source": "x",
             "source_handle": source_handle,
             "venue": ev_venue,
-            "members": detect_members(text_norm, members),
+            "members": ev_mems,
             "details": extract_key_details(text_norm, clean_title),
             "description": clean_x_noise(text_norm, keep_newlines=True)[:500],
             "url": tweet_url or default_url,
@@ -1424,12 +1549,13 @@ def dedup_key(ev: Dict[str, Any]) -> str:
     return f"{ev.get('date', '')}|{norm_title[:24]}"
 
 
-def event_score(ev: Dict[str, Any]) -> Tuple[int, int, int, int]:
+def event_score(ev: Dict[str, Any]) -> Tuple[int, int, int, int, int]:
     is_official_site = 1 if ev.get("source") == "official" else 0
     is_group_or_member = 1 if ev.get("source_handle") in ("@fantastics_fext", "@fantastics_live", "@taiki__official", "@yuseiyagi_YY", "EXILE TRIBE mobile", "FANTASTICS FC") else 0
-    has_time = 1 if ev.get("start_time") else 0
+    has_quotes = 1 if ("『" in ev.get("title", "") or "「" in ev.get("title", "")) else 0
+    has_time = 1 if (ev.get("start_time") or ev.get("end_time")) else 0
     has_venue = 1 if ev.get("venue") else 0
-    return (is_official_site, has_time, is_group_or_member, has_venue)
+    return (is_official_site, is_group_or_member, has_quotes, has_time, has_venue)
 
 
 def time_to_minutes(t: str) -> Optional[int]:
@@ -1443,7 +1569,19 @@ def time_to_minutes(t: str) -> Optional[int]:
 
 
 def norm_for_compare(s: str) -> str:
-    return re.sub(r"[\s\.。、,!！?？「」『』()（）#【】\[\]〜~\-]", "", unicodedata.normalize("NFKC", s).lower())
+    return re.sub(r"[\s\.。、,!！?？「」『』()（）#【】\[\]〜~\-・･&＆/]", "", unicodedata.normalize("NFKC", s).lower())
+
+
+def core_compare_key(s: str) -> str:
+    """去除年份、常见宣传修饰词后的核心比较串（使 GOETHE 3月号 == GOETHE 2027年3月号，超英雄祭 ALL HEROES 2027 == 超英雄祭2027）。"""
+    c = norm_for_compare(s)
+    c = re.sub(r"202\d年?", "", c)
+    for fluff in [
+        "発売", "表紙", "解禁", "決定", "開催", "出演", "公開収録イベント", "公開収録", "イベント",
+        "雑誌掲載", "スペシャルエディション", "allheroesliveshow", "が飾る", "モノクロ8p"
+    ]:
+        c = c.replace(fluff, "")
+    return c
 
 
 def extract_core_quotes(s: str) -> List[str]:
@@ -1466,6 +1604,11 @@ def is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
             return True
         if SequenceMatcher(None, na, nb).ratio() >= 0.72:
             return True
+        ca = core_compare_key(a.get("title", ""))
+        cb = core_compare_key(b.get("title", ""))
+        if ca and cb and len(ca) >= 3 and len(cb) >= 3:
+            if ca == cb or ca in cb or cb in ca:
+                return True
         # 同日且包含相同的书名号核心活动/剧名（如「超東京拡張展2.0」「ダウト -15年目の復讐-」）视为同一事件
         qa = extract_core_quotes(a.get("title", ""))
         qb = extract_core_quotes(b.get("title", ""))
@@ -1482,6 +1625,19 @@ def is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
                 lcs = SequenceMatcher(None, na, nb).find_longest_match(0, len(na), 0, len(nb))
                 if lcs.size >= 6:
                     return True
+    # 同日同分类（EVENT / MAGAZINE / LOTTERY）：若具体单人成员相同且场地相同或时间相近（<=30分钟），视为同一事件（如 DIVE TO THE NEW WORLD 与 dive813）
+    if a.get("category") == b.get("category") and a.get("category") in ("EVENT", "LOTTERY"):
+        va = (a.get("venue") or "").strip().lower()
+        vb = (b.get("venue") or "").strip().lower()
+        ma = a.get("members") or []
+        mb = b.get("members") or []
+        if va and vb and va == vb:
+            return True
+        if ma == mb and ma != ["全員"]:
+            ta = time_to_minutes(a.get("start_time", ""))
+            tb = time_to_minutes(b.get("start_time", ""))
+            if ta is not None and tb is not None and abs(ta - tb) <= 30:
+                return True
     if a.get("category") in ("TV", "RADIO") and a.get("category") == b.get("category"):
         if a.get("venue") and a.get("venue") == b.get("venue"):
             ta = time_to_minutes(a.get("start_time", ""))
@@ -1489,6 +1645,96 @@ def is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
             if ta is None or tb is None or abs(ta - tb) <= 30:
                 return True
     return False
+
+
+def sanitize_event(ev: Dict[str, Any], all_members: List[str]) -> Optional[Dict[str, Any]]:
+    """统一的事件标准化管道：清洗旧数据与新抓取数据中的标题符号、错误分类、截止时间、场馆误标与成员归属。"""
+    title_raw = ev.get("title", "")
+    desc_raw = ev.get("description", "")
+    details_raw = ev.get("details", "")
+    hay = f"{title_raw}\n{details_raw}\n{desc_raw}"
+
+    if is_noise_post(hay):
+        return None
+
+    # 1. 重新校准分类（对非人工锁定的 X / 模糊分类应用最新分类优先级）
+    if not ev.get("manual_edited"):
+        re_cat = detect_category(hay)
+        if ev.get("category") in ("OTHER", "SNS") and re_cat != "OTHER":
+            ev["category"] = re_cat
+        elif ev.get("source") == "x" and re_cat != "OTHER":
+            ev["category"] = re_cat
+        elif "ドラマ" in title_raw and ev.get("category") in ("TV", "WEB"):
+            ev["category"] = "DRAMA"
+
+    cat = ev.get("category", "OTHER")
+
+    # 2. 清理场馆误标（MAGAZINE / ANNIVERSARY / LOTTERY 不挂演唱会场馆；FAN CLUB / CHRONICLE 不误标 CL）
+    if cat in ("MAGAZINE", "ANNIVERSARY", "LOTTERY"):
+        ev["venue"] = ""
+    elif ev.get("venue") == "CL" and ("FAN CLUB" in hay.upper() or "CHRONICLE" in hay.upper()):
+        ev["venue"] = ""
+    elif ev.get("venue") == "YouTube" and cat == "MOVIE":
+        ev["venue"] = ""
+    elif not ev.get("venue") and desc_raw:
+        m_loc = re.search(r"(?:会場|場所|📍)\s*[:：]?\s*([^\n(（]+)", unicodedata.normalize("NFKC", desc_raw))
+        if m_loc and cat not in ("MAGAZINE", "ANNIVERSARY", "LOTTERY"):
+            ev["venue"] = strip_symbols_and_urls(m_loc.group(1))[:40]
+
+    # 3. 统一清洗标题（仅当标题存在符号污染、截断省略号、日期前缀、冗长宣传句或纯标签退化时重新提纯，保留已干净的标题）
+    is_bare_tag = ("『" not in title_raw and "「" not in title_raw and len(title_raw) <= 14 and bool(re.match(r"^[A-Za-z0-9_]+$", title_raw)))
+    needs_retitle = (
+        "..." in title_raw
+        or is_bare_tag
+        or len(title_raw) > 58
+        or bool(re.search(r"[\u2500-\u257f\u2580-\u25ff\u2610-\u27bf\U0001f000-\U0001faff]", title_raw))
+        or bool(re.match(r"^(?:20\d{2}/)?\d{1,2}/\d{1,2}\s*\(", title_raw))
+        or "「全" in title_raw
+        or "応募方法" in title_raw
+        or (cat == "MAGAZINE" and ("発売" in title_raw or "雑誌掲載" in title_raw or "東京ドーム" in title_raw))
+    )
+    if needs_retitle and not ev.get("manual_edited"):
+        if desc_raw and len(desc_raw) >= len(title_raw):
+            extracted = extract_clean_title(desc_raw, all_members)
+            ev["title"] = format_unified_title(extracted, ev.get("venue", ""), desc_raw, cat)
+        else:
+            ev["title"] = format_unified_title(title_raw, ev.get("venue", ""), desc_raw, cat)
+    else:
+        ev["title"] = strip_symbols_and_urls(title_raw)
+
+    # 过滤无实质节目名的残缺碎片（如「24:25~ 八木勇征 出演」）
+    check_empty = ev["title"]
+    for m_name in all_members + ["FANTASTICS"]:
+        check_empty = check_empty.replace(m_name, "")
+    if re.sub(r"[\s出演生放送:~〜0-9]", "", check_empty) == "":
+        return None
+
+    # 4. 时间校准：若正文含「開演 HH:MM」优先取開演；若含「HH:MMまで / 締切 / 〆」放入 end_time
+    norm_hay = unicodedata.normalize("NFKC", hay)
+    m_kaien = re.search(r"開演\s*(\d{1,2}:\d{2})|(\d{1,2}:\d{2})\s*開演", norm_hay)
+    if m_kaien and cat in ("EVENT", "LIVE"):
+        kt = m_kaien.group(1) or m_kaien.group(2)
+        kh, km = kt.split(":")
+        ev["start_time"] = f"{int(kh):02d}:{km}"
+    if ev.get("start_time") and not ev.get("end_time"):
+        st = ev["start_time"]
+        st_short = st.lstrip("0") if st.startswith("0") else st
+        if re.search(rf"(?:{re.escape(st)}|{re.escape(st_short)})\s*(?:まで|締切|〆|終了|迄)", norm_hay) or (cat == "LOTTERY" and re.search(r"(?:締切|〆|まで)", norm_hay)):
+            ev["end_time"] = st
+            ev["start_time"] = ""
+
+    # 5. 成员归属校准：明确写「出演:FANTASTICS」归全員；写具体成员归具体成员；个人 X 官号未提 FANTASTICS 时归属本人
+    if not ev.get("manual_edited"):
+        if any(k in hay for k in ["出演:FANTASTICS", "出演：FANTASTICS", "FANTASTICS（全員）", "FANTASTICS全員"]):
+            ev["members"] = ["全員"]
+        elif ev.get("members") == ["全員"]:
+            found_m = [m for m in all_members if m in hay]
+            if 0 < len(found_m) < 8 and "FANTASTICSメンバー" not in hay:
+                ev["members"] = found_m
+            elif ev.get("source_handle") in SOLO_ACCOUNT_MEMBER and "FANTASTICS" not in hay.upper():
+                ev["members"] = [SOLO_ACCOUNT_MEMBER[ev["source_handle"]]]
+
+    return ev
 
 
 def merge_and_save(new_events: List[Dict[str, Any]]):
@@ -1576,35 +1822,14 @@ def merge_and_save(new_events: List[Dict[str, Any]]):
                 ep["details"] = (seed.get("details") or "") + (" ・" if seed.get("details") else "") + f"每周固定播出（第{wk + 1}周 / 共一季）"
                 merged[ep_id] = ep
 
-    # 成员字段自检：若标记为「全員」但标题/说明中明确写了具体成员（如 登壇:木村慧人 / 掲載:世界…），自动修正为具体成员
+    # 统一标准化与噪音清洗管道：对所有新旧条目统一执行标题提纯、分类校准、截止/开演时间校准、场馆清洗与成员归属校准
     all_members = ["世界", "佐藤大樹", "澤本夏輝", "瀬口黎弥", "堀夏喜", "木村慧人", "八木勇征", "中島颯太"]
-    for ev in merged.values():
-        if ev.get("members") == ["全員"]:
-            hay = f"{ev.get('title', '')}\n{ev.get('details', '')}\n{ev.get('description', '')}"
-            found_m = [m for m in all_members if m in hay]
-            if 0 < len(found_m) < 8 and not any(k in hay for k in ["出演:FANTASTICS", "出演：FANTASTICS", "FANTASTICS（全員）", "FANTASTICS全員", "FANTASTICSメンバー"]):
-                ev["members"] = found_m
-
-    # 清理噪音总结帖（如「時間帯別にまと」）并重新校准抽奖活动（プレゼントキャンペーン -> LOTTERY）
     for eid in list(merged.keys()):
-        ev = merged[eid]
-        hay_n = f"{ev.get('title', '')} {ev.get('description', '')}"
-        if any(nk in hay_n for nk in NOISE_KEYWORDS):
+        cleaned_ev = sanitize_event(merged[eid], all_members)
+        if cleaned_ev is None:
             del merged[eid]
-            continue
-        if any(k in hay_n for k in ["プレゼントキャンペーン", "応募方法", "チェキプレゼント", "サイン入りチェキ", "プレゼント企画"]):
-            ev["category"] = "LOTTERY"
-            m_acc = re.search(r"@([A-Za-z0-9_]{3,})", ev.get("description", "")) or re.search(r"@([A-Za-z0-9_]+)", ev.get("title", ""))
-            if ("さん" in ev.get("title", "") and "応募方法" in ev.get("title", "")) or ev.get("title", "").startswith("GI "):
-                prefix = m_acc.group(1).replace("_magazine", "").upper() if m_acc else "GINGER"
-                ev["title"] = f"{prefix} プレゼントキャンペーン".strip()
-        # 若已有条目的开始时间实际上是截止时间（如「18:00まで / 締切 / 〆」），自动修正为 end_time
-        if ev.get("start_time") and not ev.get("end_time"):
-            st = ev["start_time"]
-            st_short = st.lstrip("0") if st.startswith("0") else st
-            if re.search(rf"(?:{re.escape(st)}|{re.escape(st_short)})\s*(?:まで|締切|〆|終了|迄)", hay_n) or (ev.get("category") == "LOTTERY" and re.search(r"(?:締切|〆|まで)", hay_n)):
-                ev["end_time"] = st
-                ev["start_time"] = ""
+        else:
+            merged[eid] = cleaned_ev
 
     # 跨渠道统一去重（标题高度相似 / 包含，或同日同台同档期 -> 只保留 1 条）
     deduped: List[Dict[str, Any]] = []

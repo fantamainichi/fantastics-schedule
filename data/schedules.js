@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-28T11:29:17+09:00",
+  "last_updated": "2026-12-28T11:54:36+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
@@ -183,7 +183,7 @@ window.FANTASTICS_SCHEDULES = {
       "source_handle": "EXILE TRIBE mobile",
       "venue": "日本テレビ",
       "members": [
-        "世界"
+        "全員"
       ],
       "details": "出演:FANTASTICS",
       "description": "12/3(木)24:59~\n日本テレビ『MVP冠特番世界の&TEAM FANTASTICSにムチャブリカンペ』\n出演:FANTASTICS",
@@ -236,7 +236,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "",
       "end_time": "",
       "timezone": "JST",
-      "category": "OTHER",
+      "category": "EVENT",
       "source": "official",
       "source_handle": "FANTASTICS FC",
       "venue": "",
@@ -412,7 +412,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "20:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "TV",
+      "category": "DRAMA",
       "source": "official",
       "source_handle": "EXILE TRIBE mobile",
       "venue": "NHK",
@@ -821,7 +821,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "87a9691f7b4f",
-      "title": "12/11(金)17:05~19:00 JOY FM『Super Friday DJ Po...",
+      "title": "JOY FM『Super Friday DJ Pocky’s Radio Show! WEEKEND JAM』",
       "date": "2026-12-11",
       "end_date": "",
       "start_time": "17:05",
@@ -1156,7 +1156,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "20:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "WEB",
+      "category": "DRAMA",
       "source": "official",
       "source_handle": "EXILE TRIBE mobile",
       "venue": "",
@@ -1342,7 +1342,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "853a1f398fea",
-      "title": "三井ショッピングパーク ららぽーと名古屋みなとアクルス屋外イベントスペース「デカゴン」1st EP「Puzzle」発売記念 スペシャルリリースイベント",
+      "title": "三井ショッピングパーク ららぽーと名古屋みなとアクルス屋外イベントスペース「デカゴン」八木勇征 1st EP「Puzzle」発売記念 スペシャルリリースイベント",
       "date": "2026-12-24",
       "end_date": "",
       "start_time": "15:00",
@@ -1361,7 +1361,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "4d98cb127988",
-      "title": "EXILE TRIBE STATION『FANTASTICS VOCALIST LIVE 2026 \"山羊と犬\"』TRIBE PHOTO販売",
+      "title": "EXILE TRIBE STATION「FANTASTICS VOCALIST LIVE 2026 \"山羊と犬\"」 PHOTO販売決定",
       "date": "2026-12-24",
       "end_date": "",
       "start_time": "18:00",
@@ -1496,7 +1496,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "c7ce07cc8a96",
-      "title": "雑誌掲載 BARFOUT! 12月25日発売  (モノクロ8P)",
+      "title": "『BARFOUT!』",
       "date": "2026-12-25",
       "end_date": "",
       "start_time": "",
@@ -1518,7 +1518,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "b763a6441b43",
-      "title": "HMV&BOOKS online『GL-9 FANTASTICS MUSEUM グッズEC販売決定!! 12/25(金)10...』",
+      "title": "HMV&BOOKS online『GL-9 FANTASTICS MUSEUM』グッズEC販売",
       "date": "2026-12-25",
       "end_date": "2027-01-11",
       "start_time": "10:00",
@@ -1671,7 +1671,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "6bf1e8c8e469",
-      "title": "Echoes",
+      "title": "Echoes POP-UP 12/27まで開催",
       "date": "2026-12-27",
       "end_date": "",
       "start_time": "",
@@ -1709,25 +1709,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/fantastics_fext/status/2136821316481421454"
     },
     {
-      "id": "bc80069498a4",
-      "title": "📺24:25~  出演",
-      "date": "2026-12-27",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "OTHER",
-      "source": "x",
-      "source_handle": "@fantastics_fext",
-      "venue": "",
-      "members": [
-        "八木勇征"
-      ],
-      "details": "",
-      "description": "📺24:25~ #八木勇征 出演",
-      "url": "https://x.com/fantastics_fext/status/2136821316481421454"
-    },
-    {
       "id": "ebf64c9e4c25",
       "title": "ミュージック・ジャパンTV『FANTASTICS スペシャル』",
       "date": "2026-12-27",
@@ -1746,26 +1727,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "出演:澤本夏輝、木村慧人 / ※アンコール放送",
       "description": "12/27(日)14:00~15:00\nミュージック・ジャパンTV『FANTASTICS スペシャル』\n出演:澤本夏輝、木村慧人\n※アンコール放送",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
-    },
-    {
-      "id": "eed59e5cbd1b",
-      "title": "HiGH_LOW",
-      "date": "2026-12-28",
-      "end_date": "",
-      "start_time": "10:23",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RELEASE",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "堀夏喜",
-        "中島颯太"
-      ],
-      "details": "12/28月ライブ配信",
-      "description": "HiGH&LOW THE 戦国 LOVE&HATE\n12/28月ライブ配信\n⏩x.gd/qKbpL\n得500円分オトク\n得無料トライアル併用がおすすめ\n水美舞斗ら宝塚歌劇団 宙組キャストと、藤原樹・浦川翔平(THE RAMPAGE)、中島颯太・堀夏喜(FANTASTICS)らLDHアーティストが集結\n#HiGH_LOW\n10:23",
-      "url": "https://x.com/HarnessDev72943/status/2137358921568567741"
     },
     {
       "id": "feb1432ec454",
@@ -1788,13 +1749,13 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "e79b2808e05b",
-      "title": "YAMASHO",
+      "title": "HiGH&LOW THE 戦国 LOVE&HATE オンデマンド配信",
       "date": "2026-12-28",
       "end_date": "",
       "start_time": "18:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "RELEASE",
+      "category": "WEB",
       "source": "x",
       "source_handle": "X Tag检索",
       "venue": "",
@@ -1954,8 +1915,7 @@ window.FANTASTICS_SCHEDULES = {
       "source_handle": "EXILE TRIBE mobile",
       "venue": "TBS",
       "members": [
-        "世界",
-        "八木勇征"
+        "全員"
       ],
       "details": "出演:FANTASTICS、八木勇征 / ※世界は「踊ってみた企画」にも出演",
       "description": "12/31(木)23:45~29:00\nTBS『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』\n出演:FANTASTICS、八木勇征\n※世界は「踊ってみた企画」にも出演",
@@ -1982,7 +1942,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "14a4968d94cf",
-      "title": "テレビ朝日「全50話」を25時間OA📺",
+      "title": "テレビ朝日『仮面ライダーガヴ』「全50話」を25時間OA",
       "date": "2027-01-01",
       "end_date": "",
       "start_time": "06:00",
@@ -1993,7 +1953,7 @@ window.FANTASTICS_SCHEDULES = {
       "source_handle": "@sekai_official_",
       "venue": "テレビ朝日",
       "members": [
-        "全員"
+        "世界"
       ],
       "details": "お正月全話一挙放送🎍",
       "description": "【ch1】\n/\n#仮面ライダーガヴ🍇\nお正月全話一挙放送🎍\n\\\n2027/1/1(金)あさ6時~\nテレ朝チャンネル1にて\n「全50話」を25時間OA📺\nイッキ見&録画のチャンス🍭\nぜひご覧ください👀\n▼詳細はこちらから\ntv-asahi.co.jp/ch/contents/an...\n@GavvToei",
@@ -2171,27 +2131,8 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.tv-asahi.co.jp/fantastics-park/"
     },
     {
-      "id": "9abd36a2a214",
-      "title": "東京ドーム『フリックス』",
-      "date": "2027-01-06",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "MAGAZINE",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "東京ドーム",
-      "members": [
-        "八木勇征"
-      ],
-      "details": "1/6発売▶link.amazon/B06zlhT25",
-      "description": "#フリックス\n⭐ #FLIX\n⭐ #entaFLIX\n1/6発売▶link.amazon/B06zlhT25\n表紙 #山中柔太朗\n⭐ #MiLK\n⭐ #ミルク\n⭐ #沢村玲\n⭐ #鬼倉龍大\n⭐\n#知念英和\n⭐ #田中圭\n⭐ #小笠原海\n⭐ #八木勇征\n⭐ #超特急\n超特急東京ドーム初LIVEレポート\nAD",
-      "url": "https://x.com/ichigoameno19/status/2137313115087999304"
-    },
-    {
       "id": "57ea017273a4",
-      "title": "フジテレビ『あいまい弁護士 相原舞』第1話先行試写＆制作発表会見",
+      "title": "フジテレビ『あいまい弁護士 相原舞』第1話先行試写&制作発表会見",
       "date": "2027-01-07",
       "end_date": "",
       "start_time": "",
@@ -2495,7 +2436,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "320f0f1f3c3c",
-      "title": "┌ ┐ 仮面ライダーのムービーレーベル THE KAMENRIDER CHRONICLE ...",
+      "title": "THE KAMENRIDER CHRONICLE 新作発表",
       "date": "2027-01-16",
       "end_date": "",
       "start_time": "",
@@ -2506,7 +2447,7 @@ window.FANTASTICS_SCHEDULES = {
       "source_handle": "@sekai_official_",
       "venue": "",
       "members": [
-        "全員"
+        "世界"
       ],
       "details": "",
       "description": "┌ ┐\n仮面ライダーのムービーレーベル\nTHE KAMENRIDER CHRONICLE が\n新作発表に向け再び動き出す!\n1 月16 日(土)正午\n作品発表!\n└ ┘",
@@ -2665,25 +2606,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://www.tv-asahi.co.jp/my-th/eiyusai2027/"
     },
     {
-      "id": "47e4f1312027",
-      "title": "超英雄祭2027",
-      "date": "2027-01-21",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RELEASE",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "全員"
-      ],
-      "details": "1/21(木)の出演が決まっています / TELASA配信",
-      "description": "#超英雄祭2027\n#FANTASTICS\n#仮面ライダーガヴ\n1/21(木)の出演が決まっています\nTELASA配信",
-      "url": "https://x.com/natsumi_LuvU/status/2137366062157164989"
-    },
-    {
       "id": "8d201c30e578",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-01-22",
@@ -2723,26 +2645,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "a74c4f4d4bc5",
-      "title": "🔹「DIVE TO THE NEW WORLD」公開収録イベント",
-      "date": "2027-01-22",
-      "end_date": "",
-      "start_time": "18:30",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "EVENT",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "八木勇征"
-      ],
-      "details": "18:30 開場 / 19:00 開演 / 20:00 終了予定 / 【ゲスト】#八木勇征(#FANTASTICS from EXILE TRIBE)",
-      "description": "🔹「DIVE TO THE NEW WORLD」公開収録イベント\nj-wave.co.jp/jlc/jme/entry/...\n【日時】2027年1月22日(金)\n18:30 開場 / 19:00 開演 / 20:00 終了予定\n【ゲスト】#八木勇征(#FANTASTICS from EXILE TRIBE)\n【MC】SKY-HI\n【優先観覧席ご招待】J-me会員70名様\n※応募にはJ-meポイント100ポイントが必要\n※J-meの登録はこちらから\nj-wave.co.jp/jlc/\n▪ 会場 SIX WAKE HALL(東京都港区六本木5丁目16-7)\n▪ 締切 2027年1月11日(月・祝)23:59まで",
-      "url": "https://x.com/Fairwind94040/status/2137186078838882535"
-    },
-    {
-      "id": "88bbe4a9f4cb",
-      "title": "dive813",
+      "title": "SIX WAKE HALL「DIVE TO THE NEW WORLD」公開収録イベント",
       "date": "2027-01-22",
       "end_date": "",
       "start_time": "19:00",
@@ -2751,13 +2654,13 @@ window.FANTASTICS_SCHEDULES = {
       "category": "EVENT",
       "source": "x",
       "source_handle": "X Tag检索",
-      "venue": "",
+      "venue": "SIX WAKE HALL",
       "members": [
         "八木勇征"
       ],
-      "details": "ゲストは #FANTASTICS #八木勇征 さん! / 1月22日(金)19:00 開演",
-      "description": "⚡ 公開収録イベント開催⚡\nSKY-HIがナビゲート!\nDIVE TO THE NEW WORLD\nゲストは #FANTASTICS #八木勇征 さん!\n1月22日(金)19:00 開演\n📍SIX WAKE HALL\nJ-me会員70名様をご招待!\n応募締切は1月11日(月)まで!\nぜひご応募ください👇\nj-wave.co.jp/jlc/jme/entry/...\n#dive813\n@fantastics_fext",
-      "url": "https://x.com/dive813/status/2137164447462597113"
+      "details": "18:30 開場 / 19:00 開演 / 20:00 終了予定 / 【ゲスト】#八木勇征(#FANTASTICS from EXILE TRIBE)",
+      "description": "🔹「DIVE TO THE NEW WORLD」公開収録イベント\nj-wave.co.jp/jlc/jme/entry/...\n【日時】2027年1月22日(金)\n18:30 開場 / 19:00 開演 / 20:00 終了予定\n【ゲスト】#八木勇征(#FANTASTICS from EXILE TRIBE)\n【MC】SKY-HI\n【優先観覧席ご招待】J-me会員70名様\n※応募にはJ-meポイント100ポイントが必要\n※J-meの登録はこちらから\nj-wave.co.jp/jlc/\n▪ 会場 SIX WAKE HALL(東京都港区六本木5丁目16-7)\n▪ 締切 2027年1月11日(月・祝)23:59まで",
+      "url": "https://x.com/Fairwind94040/status/2137186078838882535"
     },
     {
       "id": "301db901d0be",
@@ -2837,7 +2740,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "54737b1a4328",
-      "title": "八木勇征が飾る『GOETHE 3月号』が1月25日発売!",
+      "title": "『GOETHE 3月号』",
       "date": "2027-01-25",
       "end_date": "",
       "start_time": "",
@@ -2853,44 +2756,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "🎉ベストセラー1位も納得の圧倒的充実度🎉\n八木勇征が飾る『GOETHE 3月号』が1月25日発売!\nご購入・予約はこちらから👇\n▶ amazon.co.jp/dp/B0HWJM19V1/...\n八木勇征(FANTASTICS)、ゲーテ編集部🎨\n表紙の魅力も実用的な特集も大満足の永久保存版です!\n#八木勇征 #FANTASTICS #AD",
       "url": "https://x.com/bayfield_hinata/status/2137341005430939891"
-    },
-    {
-      "id": "c86c8cddd05c",
-      "title": "GOETHE 2027年3月号📕 1月25日(月)発売 表紙ー🙌 Amazon⏬ amzn...",
-      "date": "2027-01-25",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "MAGAZINE",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "八木勇征"
-      ],
-      "details": "1月25日(月)発売",
-      "description": "GOETHE 2027年3月号📕\n1月25日(月)発売\n表紙ー🙌\n#八木勇征\n#FANTASTICS\nAmazon⏬\namzn.asia/d/0fQpGLuY",
-      "url": "https://x.com/mii48773701/status/2137177013287063656"
-    },
-    {
-      "id": "278dc23a06c6",
-      "title": "渋谷愛ビジョン",
-      "date": "2027-01-25",
-      "end_date": "",
-      "start_time": "00:29",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "ANNIVERSARY",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "佐藤大樹"
-      ],
-      "details": "",
-      "description": "#佐藤大樹(FANTASTICS from EXILE TRIBE)さん、1月25日がお誕生日だジョン!\n推しの誕生日を、渋谷の大きな画面 #渋谷愛ビジョン でお祝いしよう♡\n予約できるメッセージは362日で19,910通。でも一年後のこの日に予約できるのは、午前0時29通・お昼12時25通だけだジョン。",
-      "url": "https://x.com/sby_aivision/status/2137173793319567487"
     },
     {
       "id": "c36a83343ea2",
@@ -3046,7 +2911,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "c55fb2955dee",
-      "title": "『三代目 J SOUL BROTHERS 山下健二郎のZERO BASE presents 超★山フェス2027 〜HYPER EAST～ / 〜SUPER WEST～』 [東京] 東京国際フォーラム ホールA",
+      "title": "『三代目 J SOUL BROTHERS 山下健二郎のZERO BASE presents 超 山フェス2027 〜HYPER EAST~ / 〜SUPER WEST~』 [東京] 東京国際フォーラム ホールA",
       "date": "2027-01-30",
       "end_date": "",
       "start_time": "16:30",
@@ -3825,7 +3690,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "a34d304611ed",
-      "title": "『三代目 J SOUL BROTHERS 山下健二郎のZERO BASE presents 超★山フェス2027 〜HYPER EAST～ / 〜SUPER WEST～』 [大阪] 大阪国際会議場(グランキューブ大阪) メインホール",
+      "title": "『三代目 J SOUL BROTHERS 山下健二郎のZERO BASE presents 超 山フェス2027 〜HYPER EAST~ / 〜SUPER WEST~』 [大阪] 大阪国際会議場(グランキューブ大阪) メインホール",
       "date": "2027-02-26",
       "end_date": "",
       "start_time": "18:00",
@@ -4110,7 +3975,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "14ce2dc6bea2",
-      "title": "NEW SINGLE『Echoes』スペシャルリリースイベント（関東会場）",
+      "title": "NEW SINGLE『Echoes』スペシャルリリースイベント(関東会場)",
       "date": "2027-03-07",
       "end_date": "",
       "start_time": "",
@@ -4689,7 +4554,7 @@ window.FANTASTICS_SCHEDULES = {
       "category": "MOVIE",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "YouTube",
+      "venue": "",
       "members": [
         "八木勇征"
       ],
@@ -5098,7 +4963,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "726d33e1bafb",
-      "title": "NEW SINGLE『Echoes』スペシャルリリースイベント（関西会場）",
+      "title": "NEW SINGLE『Echoes』スペシャルリリースイベント(関西会場)",
       "date": "2027-04-10",
       "end_date": "",
       "start_time": "",
@@ -5231,7 +5096,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "9acb3d21adb1",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [山梨] YCC県民文化ホール (山梨県立県民文化ホール)",
+      "title": "[山梨] YCC県民文化ホール (山梨県立県民文化ホール)『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』",
       "date": "2027-04-15",
       "end_date": "",
       "start_time": "18:30",
@@ -5764,7 +5629,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "20d560027172",
-      "title": "『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』（昼公演）",
+      "title": "『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』(昼公演)",
       "date": "2027-05-05",
       "end_date": "",
       "start_time": "12:00",
@@ -5784,7 +5649,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "e06760e90164",
-      "title": "『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』（夜公演）",
+      "title": "『EXILE B HAPPY SHOW 〜ワンダーヤード〜 2027』(夜公演)",
       "date": "2027-05-05",
       "end_date": "",
       "start_time": "17:00",
@@ -5918,7 +5783,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "d62c143b3eca",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [高知] 新来島高知重工ホール(高知県立県民文化ホール) オレンジホール",
+      "title": "[高知] 新来島高知重工ホール(高知県立県民文化ホール) オレンジホール『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 追加公演",
       "date": "2027-05-09",
       "end_date": "",
       "start_time": "17:00",
@@ -6849,7 +6714,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "f54bb66ad578",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [秋田] あきた芸術劇場ミルハス 大ホール",
+      "title": "[秋田] あきた芸術劇場ミルハス 大ホール『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』",
       "date": "2027-06-13",
       "end_date": "",
       "start_time": "17:00",
@@ -7210,7 +7075,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "87751d7ba503",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [北海道] 札幌文化芸術劇場 hitaru",
+      "title": "[北海道] 札幌文化芸術劇場 hitaru『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 追加公演",
       "date": "2027-06-28",
       "end_date": "",
       "start_time": "18:30",
@@ -7932,7 +7797,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "7de10e2640ab",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [鳥取] 米子コンベンションセンター BiG SHiP",
+      "title": "[鳥取] 米子コンベンションセンター BiG SHiP『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』",
       "date": "2027-07-25",
       "end_date": "",
       "start_time": "17:00",
@@ -8046,7 +7911,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "69e814582618",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [愛知] 名古屋国際会議場センチュリーホール",
+      "title": "[愛知] 名古屋国際会議場センチュリーホール『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』",
       "date": "2027-07-30",
       "end_date": "",
       "start_time": "18:30",
@@ -8103,7 +7968,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "a805661cfd40",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [愛知] 名古屋国際会議場センチュリーホール",
+      "title": "[愛知] 名古屋国際会議場センチュリーホール『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』",
       "date": "2027-07-31",
       "end_date": "",
       "start_time": "17:00",
@@ -8625,7 +8490,7 @@ window.FANTASTICS_SCHEDULES = {
       "category": "ANNIVERSARY",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "YouTube",
+      "venue": "",
       "members": [
         "中島颯太"
       ],
@@ -9357,7 +9222,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "95a6c3061132",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [福井] フェニックス・プラザ エルピス大ホール",
+      "title": "[福井] フェニックス・プラザ エルピス大ホール『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 追加公演",
       "date": "2027-09-17",
       "end_date": "",
       "start_time": "18:30",
@@ -9813,7 +9678,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "bb184652e6e8",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [京都] ロームシアター京都 メインホール",
+      "title": "[京都] ロームシアター京都 メインホール『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 追加公演",
       "date": "2027-10-05",
       "end_date": "",
       "start_time": "18:30",
@@ -10345,7 +10210,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "3567a4086ee3",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [大分] 大分 iichiko グランシアタ",
+      "title": "[大分] 大分 iichiko グランシアタ『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 追加公演",
       "date": "2027-10-24",
       "end_date": "",
       "start_time": "17:00",
@@ -10383,7 +10248,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "f95df040562a",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [佐賀] ミズ ウェルビー ホール(佐賀市文化会館)",
+      "title": "[佐賀] ミズ ウェルビー ホール(佐賀市文化会館)『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 追加公演",
       "date": "2027-10-26",
       "end_date": "",
       "start_time": "18:30",
@@ -11314,7 +11179,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "467c9a550649",
-      "title": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 [山形] やまぎん県民ホール（山形県総合文化芸術館）",
+      "title": "[山形] やまぎん県民ホール(山形県総合文化芸術館)『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 追加公演",
       "date": "2027-12-03",
       "end_date": "",
       "start_time": "18:30",
@@ -11418,7 +11283,7 @@ window.FANTASTICS_SCHEDULES = {
       "category": "ANNIVERSARY",
       "source": "official",
       "source_handle": "FANTASTICS FC",
-      "venue": "YouTube",
+      "venue": "",
       "members": [
         "全員"
       ],
