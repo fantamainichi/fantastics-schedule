@@ -62,14 +62,17 @@ def detect_category(text: str) -> str:
         "チェキプレゼント", "サイン入りチェキ", "サイン入りポラ", "プレゼント企画"
     ]):
         return "LOTTERY"
-    # 物贩 / 周边 / PHOTO贩售 / 扭蛋 / POP-UP / ETS 线上贩售优先于 LIVE / EVENT / MAGAZINE（排除“番組グッズプレ”这类抽奖赠品）
+    # 物贩 / 周边 / 成员品牌(buddix等) / PHOTO贩售 / 扭蛋 / POP-UP / ETS 线上贩售优先于 LIVE / EVENT / MAGAZINE（排除“番組グッズプレ”这类抽奖赠品）
     t_no_giveaway = t.replace("グッズプレ", "")
     if any(k in t_no_giveaway for k in [
         "GOODS", "グッズ", "物販", "PHOTO販売", "PHOTO発売", "TRIBE PHOTO", "TRIBEPHOTO",
-        "CAPSULE", "カプセル", "受注販売", "事後販売", "EC販売", "グッズ販売", "販売決定", "販売スタート",
+        "CAPSULE", "カプセル", "受注販売", "事後販売", "EC販売", "グッズ販売", "販売決定", "販売スタート", "販売開始", "販売場所", "販売期間",
         "POPUP", "POP-UP", "ポップアップ", "EXILE TRIBE STATION", "トラステ", "ONLINE STORE",
-        "アクスタ", "アクリルスタンド", "フォトカード", "キーホルダー"
+        "アクスタ", "アクリルスタンド", "フォトカード", "キーホルダー",
+        "BUDDIX", "24KARATS", "NEW YEAR'S ITEM", "NEW ITEM", "コラボアイテム", "アパレル"
     ]):
+        return "GOODS"
+    if "ON SALE" in t_no_giveaway and not any(m in t_no_giveaway for m in ["SINGLE", "ALBUM", "1ST EP", "EP『", "EP「", "DVD", "BLU-RAY"]):
         return "GOODS"
     if any(k in t for k in ["HAPPY BIRTHDAY", "誕生日", "デビュー日", "FANTARO DAY", "結成記念日"]):
         return "ANNIVERSARY"
@@ -108,6 +111,7 @@ def detect_category(text: str) -> str:
 NOISE_KEYWORDS = [
     "お譲り", "譲ります", "求めています", "チケット譲", "同行者募集", "交換希望", "定価以下",
     "時間帯別にまと", "出演情報を時間帯別", "セトリまとめ", "タイムテーブルまとめ", "見逃し配信まとめ",
+    "年末年始のスケジュール", "結成された日です", "おめでとうございます",
     "無料トライアル", "円分オトク", "渋谷愛ビジョン", "だジョン",
 ]
 
@@ -349,12 +353,15 @@ def extract_magazine_title(text: str) -> Optional[str]:
             if m_tail:
                 return f"『{inner}』{m_tail.group(1).strip()}"
             return f"『{inner}』"
-    # 2. 无书名号时匹配「雑誌名 + (202X年)?X月号/合併号」
-    m_issue = re.search(r"([A-Za-z0-9\-\+!]+|[ァ-ヶー・]{2,15}|サンデー毎日|日経エンタテインメント!?)\s*((?:20\d{2}\s*[年/]\s*)?\d{1,2}(?:[/・･]\d{1,2})?\s*(?:月|合併|増刊)?号)", norm)
+    # 2. 无书名号时匹配「雑誌名 + (202X年)?X月号/合併号」或「雑誌名 + VOL.X」
+    m_issue = re.search(r"([A-Za-z0-9\-\+!]+|[ァ-ヶー・]{2,15}|サンデー毎日|日経エンタテインメント!?)\s*(?:[\(（][ァ-ヶー]+[\)）]\s*)?((?:20\d{2}\s*[年/]\s*)?\d{1,2}(?:[/・･]\d{1,2})?\s*(?:月|合併|増刊)?号)", norm)
     if m_issue:
         mag_name = m_issue.group(1).strip()
         issue_part = re.sub(r"\s+", "", m_issue.group(2))
         return f"『{mag_name} {issue_part}』"
+    m_vol = re.search(r"\b([A-Z][A-Za-z0-9\-&!]{2,18})(?:\s+[ァ-ヶー・]{2,15})?\s+(VOL\.?\s*\d+|創刊号)", norm, re.IGNORECASE)
+    if m_vol:
+        return f"『{m_vol.group(1).strip()} {m_vol.group(2).upper().replace(' ', '')}』"
     # 3. 已知杂志名兜底（如 BARFOUT! 12月25日発売）
     for known in ["BARFOUT!", "GOETHE", "B-PASS", "JUNON", "anan", "PASH!", "FLIX", "フリックス", "+act.", "サンデー毎日"]:
         if known.upper() in norm.upper():
@@ -377,6 +384,8 @@ def extract_clean_title(text: str, members: List[str]) -> str:
         if re.match(r"^[\\／/|+]+$", s) or re.match(r"^[\\／/].*[\\／/]$", s):
             continue
         if re.match(r"^(?:日時|時間|会場|場所|出演|詳細|期間|販売期間|応募方法|締切)\s*[:：]?", s) and len(s) < 30:
+            continue
+        if re.search(r"はこちら(?:から)?!?$", s) and len(s) < 25:
             continue
         parts = s.split()
         if parts and all(p.startswith("#") or p.startswith("@") for p in parts):
@@ -401,8 +410,8 @@ def extract_clean_title(text: str, members: List[str]) -> str:
         if m_radio_hdr and not any(g in m_radio_hdr.group(1) for g in ["お知らせ", "出演情報", "放送情報", "ラジオ"]):
             return m_radio_hdr.group(1).strip()
     if cat == "LOTTERY" and any(k in joined_norm for k in ["プレゼントキャンペーン", "チェキ", "応募方法"]):
-        m_acc = re.search(r"@([A-Za-z0-9_]{3,})", text)
-        prefix = m_acc.group(1).replace("_magazine", "").upper() if m_acc else ""
+        handles = [h for h in re.findall(r"@([A-Za-z0-9_]{3,})", text) if h.lower() not in ("fantastics_fext", "fantastics_live", "sekai_official_", "taiki__official", "yuseiyagi_yy")]
+        prefix = handles[0].replace("_magazine", "").replace("_inf", "").upper() if handles else ""
         return f"{prefix} プレゼントキャンペーン".strip()
     if cat == "MAGAZINE":
         mag_t = extract_magazine_title(text)
@@ -994,14 +1003,14 @@ def parse_live_tour_page(body_text: str, detail_url: str, members: List[str], de
     while i < len(lines):
         ln = lines[i]
         m_pref_venue = re.match(r"^[\[【]([^\]】]{2,6})[\]】]\s+(.+)$", ln)
-        if m_pref_venue and not any(k in m_pref_venue.group(1) for k in ["テレビ", "ラジオ", "雑誌", "注意", "詳細", "料金", "チケット", "公演", "スケジュール", "全席", "お問"]):
+        if m_pref_venue and not any(k in m_pref_venue.group(1) for k in ["テレビ", "ラジオ", "雑誌", "注意", "詳細", "料金", "チケット", "公演", "スケジュール", "全席", "お問", "日程", "会場", "場所", "時間", "出演", "概要"]):
             current_pref = m_pref_venue.group(1).strip()
             current_venue = m_pref_venue.group(2).replace("★追加公演★", "").strip()
             i += 1
             continue
 
         m_pref = re.match(r"^[\[【]([^\]】]{2,6})[\]】]$", ln)
-        if m_pref and not any(k in m_pref.group(1) for k in ["テレビ", "ラジオ", "雑誌", "注意", "詳細", "料金", "チケット", "公演", "スケジュール", "全席", "お問"]):
+        if m_pref and not any(k in m_pref.group(1) for k in ["テレビ", "ラジオ", "雑誌", "注意", "詳細", "料金", "チケット", "公演", "スケジュール", "全席", "お問", "日程", "会場", "場所", "時間", "出演", "概要"]):
             current_pref = m_pref.group(1).strip()
             i += 1
             continue
@@ -1573,8 +1582,9 @@ def norm_for_compare(s: str) -> str:
 
 
 def core_compare_key(s: str) -> str:
-    """去除年份、常见宣传修饰词后的核心比较串（使 GOETHE 3月号 == GOETHE 2027年3月号，超英雄祭 ALL HEROES 2027 == 超英雄祭2027）。"""
-    c = norm_for_compare(s)
+    """去除括号注音、年份、常见宣传修饰词后的核心比较串（使 GOETHE(ゲーテ)2027年3月号 == GOETHE 3月号）。"""
+    s_no_furi = re.sub(r"[\(（][ァ-ヶー・a-zA-Z\s]+[\)）]", "", unicodedata.normalize("NFKC", s))
+    c = norm_for_compare(s_no_furi)
     c = re.sub(r"202\d年?", "", c)
     for fluff in [
         "発売", "表紙", "解禁", "決定", "開催", "出演", "公開収録イベント", "公開収録", "イベント",
@@ -1634,8 +1644,8 @@ def is_same_event(a: Dict[str, Any], b: Dict[str, Any]) -> bool:
         if va and vb and va == vb:
             return True
         if ma == mb and ma != ["全員"]:
-            ta = time_to_minutes(a.get("start_time", ""))
-            tb = time_to_minutes(b.get("start_time", ""))
+            ta = time_to_minutes(a.get("start_time", "") or a.get("end_time", ""))
+            tb = time_to_minutes(b.get("start_time", "") or b.get("end_time", ""))
             if ta is not None and tb is not None and abs(ta - tb) <= 30:
                 return True
     if a.get("category") in ("TV", "RADIO") and a.get("category") == b.get("category"):
@@ -1669,7 +1679,9 @@ def sanitize_event(ev: Dict[str, Any], all_members: List[str]) -> Optional[Dict[
 
     cat = ev.get("category", "OTHER")
 
-    # 2. 清理场馆误标（MAGAZINE / ANNIVERSARY / LOTTERY 不挂演唱会场馆；FAN CLUB / CHRONICLE 不误标 CL）
+    # 2. 清理场馆误标（MAGAZINE / ANNIVERSARY / LOTTERY 不挂演唱会场馆；FAN CLUB / CHRONICLE 不误标 CL；清理误拼的「日程・」）
+    if ev.get("venue"):
+        ev["venue"] = re.sub(r"^日程・", "", ev["venue"]).strip()
     if cat in ("MAGAZINE", "ANNIVERSARY", "LOTTERY"):
         ev["venue"] = ""
     elif ev.get("venue") == "CL" and ("FAN CLUB" in hay.upper() or "CHRONICLE" in hay.upper()):
@@ -1682,16 +1694,18 @@ def sanitize_event(ev: Dict[str, Any], all_members: List[str]) -> Optional[Dict[
             ev["venue"] = strip_symbols_and_urls(m_loc.group(1))[:40]
 
     # 3. 统一清洗标题（仅当标题存在符号污染、截断省略号、日期前缀、冗长宣传句或纯标签退化时重新提纯，保留已干净的标题）
-    is_bare_tag = ("『" not in title_raw and "「" not in title_raw and len(title_raw) <= 14 and bool(re.match(r"^[A-Za-z0-9_]+$", title_raw)))
+    is_bare_tag = ("『" not in title_raw and "「" not in title_raw and len(title_raw) <= 28 and bool(re.match(r"^[A-Za-z0-9_]+$", title_raw)))
     needs_retitle = (
         "..." in title_raw
         or is_bare_tag
+        or "はこちら" in title_raw
+        or "FANTASTICS_FEXT プレゼント" in title_raw
         or len(title_raw) > 58
         or bool(re.search(r"[\u2500-\u257f\u2580-\u25ff\u2610-\u27bf\U0001f000-\U0001faff]", title_raw))
         or bool(re.match(r"^(?:20\d{2}/)?\d{1,2}/\d{1,2}\s*\(", title_raw))
         or "「全" in title_raw
         or "応募方法" in title_raw
-        or (cat == "MAGAZINE" and ("発売" in title_raw or "雑誌掲載" in title_raw or "東京ドーム" in title_raw))
+        or (cat == "MAGAZINE" and ("発売" in title_raw or "雑誌掲載" in title_raw or "東京ドーム" in title_raw or "『" not in title_raw))
     )
     if needs_retitle and not ev.get("manual_edited"):
         if desc_raw and len(desc_raw) >= len(title_raw):
@@ -1701,6 +1715,14 @@ def sanitize_event(ev: Dict[str, Any], all_members: List[str]) -> Optional[Dict[
             ev["title"] = format_unified_title(title_raw, ev.get("venue", ""), desc_raw, cat)
     else:
         ev["title"] = strip_symbols_and_urls(title_raw)
+
+    ev["title"] = re.sub(r"\s*[\(（]日程[\)）]", "", ev["title"]).strip()
+    if cat == "LOTTERY" and "先行抽選" in desc_raw and "抽選" not in ev["title"]:
+        m_live_name = re.search(r'(FANTASTICS\s+SPECIAL\s+LIVE\s+\d{4}\s*"[^"]+")', desc_raw.replace("\n", " "))
+        if m_live_name:
+            ev["title"] = f"『{m_live_name.group(1)}』FC先行抽選予約"
+        else:
+            ev["title"] = f"{ev['title']} 先行抽選予約"
 
     # 过滤无实质节目名的残缺碎片（如「24:25~ 八木勇征 出演」）
     check_empty = ev["title"]

@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-31T10:59:18+09:00",
+  "last_updated": "2026-12-31T11:22:54+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
@@ -1708,6 +1708,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://funky802.com/future/"
     },
     {
+      "id": "4a2faa4f4d30",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
+      "date": "2026-12-25",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第2周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "368a1746baf5",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2026-12-26",
@@ -1996,25 +2015,6 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/search?q=%28%23%E5%A0%80%E5%A4%8F%E5%96%9C%20OR%20%23%E6%9C%A8%E6%9D%91%E6%85%A7%E4%BA%BA%20OR%20%23%E5%85%AB%E6%9C%A8%E5%8B%87%E5%BE%81%20OR%20%23%E4%B8%AD%E5%B3%B6%E9%A2%AF%E5%A4%AA%29%20%28%E5%87%BA%E6%BC%94%20OR%20%E3%82%B2%E3%82%B9%E3%83%88%29%20-filter%3Aretweets&src=typed_query&f=live"
     },
     {
-      "id": "e99719e378e9",
-      "title": "今日12月29日は",
-      "date": "2026-12-29",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "OTHER",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "全員"
-      ],
-      "details": "",
-      "description": "今日12月29日は\n最年少愛嬌児みんなの弟 慧人\nポテンシャル高男ツンデレん 夏喜\n唯一無二お洒落色彩マン 翔太\nお調子者愛され九州男児 黎弥\n闘志燃やすストイック優男 夏輝と\n愉快で子供で誰よりもはっちゃけ\n少しだけ責任感の強いリーダー二人からなるFANTASTICSが結成された日です。#FANTASTICS",
-      "url": "https://x.com/taiki__official/status/946610784594829312/photo/1"
-    },
-    {
       "id": "0f3747f8e300",
       "title": "【CL LIVE CAST】",
       "date": "2026-12-29",
@@ -2051,63 +2051,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "2026/12/29(火)17:00〜 YouTube生配信にて当選番号発表",
       "description": "『FANTASTICS 年末ドリームビッグくじ』抽選会オンライン配信。\n日時：2026/12/29(火)17:00〜(YouTube配信)\n配信中に抽選会を行い、当選番号を発表いたします。",
       "url": "https://www.youtube.com/c/FANTASTICSfromEXILETRIBE"
-    },
-    {
-      "id": "467a2d0c211b",
-      "title": "フジテレビ『YouTube生配信』",
-      "date": "2026-12-29",
-      "end_date": "",
-      "start_time": "17:00",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "RADIO",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "フジテレビ",
-      "members": [
-        "全員"
-      ],
-      "details": "YouTube生配信 / YouTube生配信で抽選会",
-      "description": "#FANTASTICS\n12/29(火)\nFANTASTICS結成10周年\nおめでとうございます\nYouTube生配信\n17:00ごろ~\nFANTASTICS年末ドリームビッグくじ\n17:30まで販売\nYouTube生配信で抽選会\n爆笑レッドカーペット 事前盛り上げ番組\n颯太くん\n14:25~ フジテレビ\nFANTASTIC RADIO」\n20:30~",
-      "url": "https://x.com/natsumi_LuvU/status/2137615737036664841"
-    },
-    {
-      "id": "c482256bd497",
-      "title": "生配信はこちらから",
-      "date": "2026-12-29",
-      "end_date": "",
-      "start_time": "17:00",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "LOTTERY",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "全員"
-      ],
-      "details": "\\ 本日12/29(火)17:00頃〜生配信!!/ / 本日12/29(火)17:00頃〜生配信で抽選会を実施!",
-      "description": "\\ 本日12/29(火)17:00頃〜生配信!!/\nFANTASTICSのオンライン企画\n#FANTASTICS年末ドリームビッグくじ\n本日12/29(火)17:00頃〜生配信で抽選会を実施!\nその場で当選番号を発表します\nご自身の抽選番号は\nwin2win マイページよりご確認ください\n生配信はこちらから",
-      "url": "https://x.com/fantastics_fext/status/2137811709289283614/photo/1"
-    },
-    {
-      "id": "5f9a80b9ff6c",
-      "title": "FANTARO",
-      "date": "2026-12-29",
-      "end_date": "",
-      "start_time": "17:00",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "TV",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "全員"
-      ],
-      "details": "・メンバーの個人出演/限定配信",
-      "description": "˗ˏˋ #FANTASTICS ˎˊ˗\n2026 → 2027\n年末年始のスケジュール【最新版】\n本日12月29日、結成10周年\n17:00頃から年末ドリームビッグくじ抽選会\n・CDTV年越しFes./新春特番\n・メンバーの個人出演/限定配信\n・新年グッズ/応募締切\n(12月29日時点)\n#FANTARO",
-      "url": "https://x.com/OkinibiOfficial/status/2137794494309241289"
     },
     {
       "id": "cd6e24eddbab",
@@ -2149,7 +2092,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "a746422e99f1",
-      "title": "FANTASTICS_FEXT プレゼントキャンペーン",
+      "title": "プレゼントキャンペーン",
       "date": "2026-12-30",
       "end_date": "",
       "start_time": "",
@@ -2165,25 +2108,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "今の #八木勇征 にしか作り出せない唯一無二の表現が1st EP『Puzzle』に!\nインタビュー+撮りおろし\ne.\n公開記念\nサイン入りチェキ の応募〆切は本日!\n12/30(水) 23:59迄\n#YY_Puzzle #yuseiyagi #FANTASTICS\n@fantastics_fext",
       "url": "https://x.com/encore_inf/status/2138062521252868523"
-    },
-    {
-      "id": "fbf3754fc567",
-      "title": "ENCORE_INF プレゼントキャンペーン",
-      "date": "2026-12-30",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "23:59",
-      "timezone": "JST",
-      "category": "LOTTERY",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "八木勇征"
-      ],
-      "details": "",
-      "description": "#八木勇征 サイン入りチェキを1名様に\n『Puzzle』インタビュー+\ne.\n公開記念\n応募方法:\n@encore_inf をフォロー&この投稿をリポスト\n締切:12/30(水) 23:59迄\n結果:当選者様にDM送付\n#YY_Puzzle #yuseiyagi #FANTASTICS\n@fantastics_fext",
-      "url": "https://x.com/encore_inf/status/2134453820298277330/photo/1"
     },
     {
       "id": "66152bb6f36a",
@@ -2329,6 +2253,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/tvasahi_cs/status/2136982993977962829/photo/1"
     },
     {
+      "id": "9d7ac20daf16",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
+      "date": "2027-01-01",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第3周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "c17e020303ba",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2027-01-02",
@@ -2374,7 +2317,7 @@ window.FANTASTICS_SCHEDULES = {
       "start_time": "12:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "OTHER",
+      "category": "GOODS",
       "source": "x",
       "source_handle": "@fantastics_fext",
       "venue": "",
@@ -2576,6 +2519,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "50b829ee956d",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
+      "date": "2027-01-08",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第4周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "f5d12c1e7104",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2027-01-09",
@@ -2615,7 +2577,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "659d01db4095",
-      "title": "FANTASTICS SPECIAL LIVE 2027",
+      "title": "『FANTASTICS SPECIAL LIVE 2027 \"DAYDREAM\"』FC先行抽選予約",
       "date": "2027-01-09",
       "end_date": "2027-01-17",
       "start_time": "15:00",
@@ -2824,7 +2786,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "cb874ad159ad",
-      "title": "岩田剛典 (GAN/三代目 J SOUL BROTHERS)",
+      "title": "『FAVELL VOL.1』",
       "date": "2027-01-15",
       "end_date": "",
       "start_time": "",
@@ -2842,23 +2804,23 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/fumanjuu/status/2138081132310655185"
     },
     {
-      "id": "de53f41e7c7b",
-      "title": "記念すべき創刊号のW表紙を飾るのは 三代目JSOULBROTHERS のパフォーマーでありながら、2026年11月4日にミニアルバム『Blank Canvas』をリリースするなどソロでも活躍中の岩田剛典(GAN)さん",
+      "id": "689edbdc9c88",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
       "date": "2027-01-15",
       "end_date": "",
-      "start_time": "",
+      "start_time": "20:00",
       "end_time": "",
       "timezone": "JST",
-      "category": "MAGAZINE",
-      "source": "x",
-      "source_handle": "X Tag检索",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
       "venue": "",
       "members": [
         "木村慧人"
       ],
-      "details": "",
-      "description": "FAVELL ファヴェル VOL.1 創刊号 2027/1/15\n表紙 #岩田剛典\n記念すべき創刊号のW表紙を飾るのは 三代目JSOULBROTHERS のパフォーマーでありながら、2026年11月4日にミニアルバム『Blank Canvas』をリリースするなどソロでも活躍中の岩田剛典(GAN)さん\n木村慧人 #FANTASTICS",
-      "url": "https://x.com/bata_tana/status/2137839923831136376"
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第5周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "a55653febd8b",
@@ -3127,6 +3089,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/Fairwind94040/status/2137186078838882535"
     },
     {
+      "id": "9eb3e256392d",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
+      "date": "2027-01-22",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第6周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "0366c5e415ac",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2027-01-23",
@@ -3201,25 +3182,6 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "🎉ベストセラー1位も納得の圧倒的充実度🎉\n八木勇征が飾る『GOETHE 3月号』が1月25日発売!\nご購入・予約はこちらから👇\n▶ amazon.co.jp/dp/B0HWJM19V1/...\n八木勇征(FANTASTICS)、ゲーテ編集部🎨\n表紙の魅力も実用的な特集も大満足の永久保存版です!\n#八木勇征 #FANTASTICS #AD",
       "url": "https://x.com/bayfield_hinata/status/2137341005430939891"
-    },
-    {
-      "id": "29938e5ba13d",
-      "title": "『GOETHE(ゲーテ)2027年3月号』",
-      "date": "2027-01-25",
-      "end_date": "",
-      "start_time": "",
-      "end_time": "",
-      "timezone": "JST",
-      "category": "MAGAZINE",
-      "source": "x",
-      "source_handle": "X Tag检索",
-      "venue": "",
-      "members": [
-        "八木勇征"
-      ],
-      "details": "2027/1/25発売",
-      "description": "[PR]\n表紙: 八木勇征 (FANTASTICS)\n『GOETHE(ゲーテ)2027年3月号』\n2027/1/25発売\nAmazon\n↳link.amazon/B0buiKYm0\n楽天ブックス\n↳a.",
-      "url": "https://x.com/uni102121/status/2137481682639090043"
     },
     {
       "id": "c36a83343ea2",
@@ -3352,6 +3314,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "3b2a6b7f59d0",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
+      "date": "2027-01-29",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第7周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -3564,6 +3545,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "2b6d1a1d0b92",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
+      "date": "2027-02-05",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第8周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "0dda2d9e3e13",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2027-02-06",
@@ -3773,6 +3773,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "b519aa10dd9a",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
+      "date": "2027-02-12",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第9周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "7b89ad5a7dbc",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2027-02-13",
@@ -3941,6 +3960,25 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "2839f0effc33",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
+      "date": "2027-02-19",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第10周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -4189,6 +4227,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "開場 17:00 / 開演 18:00 ・出演：澤本夏輝",
       "description": "『三代目 J SOUL BROTHERS 山下健二郎のZERO BASE presents 超★山フェス2027 〜HYPER EAST～ / 〜SUPER WEST～』 [大阪] 大阪国際会議場(グランキューブ大阪) メインホール\n会場：大阪国際会議場(グランキューブ大阪) メインホール\n開場 17:00 / 開演 18:00\n出演：山下健二郎(三代目 J SOUL BROTHERS)、岩谷翔吾(THE RAMPAGE)、澤本夏輝(FANTASTICS)、モナキ、ミルクボーイ\nチケット料金：全席指定 ￥11,000（税込）",
       "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11309?ima=0000"
+    },
+    {
+      "id": "552f9190d8eb",
+      "title": "FODオリジナルドラマ『ホスト万葉集』",
+      "date": "2027-02-26",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "【配信】 / FODにて2026/12/18(金)20:00~全話一挙配信開始(全6話) / 出演:木村慧人 ・每周固定播出（第11周 / 共一季）",
+      "description": "【配信】\nFODにて2026/12/18(金)20:00~全話一挙配信開始(全6話)\nFODオリジナルドラマ『ホスト万葉集』\n出演:木村慧人",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "ff6ef53d7663",
@@ -6589,7 +6646,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "98a92600cc66",
-      "title": "『FANTASTICS SPECIAL LIVE 2027 \"DAYDREAM\"』 (日程)",
+      "title": "『FANTASTICS SPECIAL LIVE 2027 \"DAYDREAM\"』",
       "date": "2027-05-22",
       "end_date": "",
       "start_time": "17:00",
@@ -6598,7 +6655,7 @@ window.FANTASTICS_SCHEDULES = {
       "category": "LIVE",
       "source": "official",
       "source_handle": "LDH / LIVE TOUR",
-      "venue": "日程・GMOアリーナさいたま(さいたまスーパーアリーナ)",
+      "venue": "GMOアリーナさいたま(さいたまスーパーアリーナ)",
       "members": [
         "全員"
       ],
@@ -6627,7 +6684,7 @@ window.FANTASTICS_SCHEDULES = {
     },
     {
       "id": "8938ead1866c",
-      "title": "『FANTASTICS SPECIAL LIVE 2027 \"DAYDREAM\"』 (日程)",
+      "title": "『FANTASTICS SPECIAL LIVE 2027 \"DAYDREAM\"』",
       "date": "2027-05-23",
       "end_date": "",
       "start_time": "16:00",
@@ -6636,7 +6693,7 @@ window.FANTASTICS_SCHEDULES = {
       "category": "LIVE",
       "source": "official",
       "source_handle": "LDH / LIVE TOUR",
-      "venue": "日程・GMOアリーナさいたま(さいたまスーパーアリーナ)",
+      "venue": "GMOアリーナさいたま(さいたまスーパーアリーナ)",
       "members": [
         "全員"
       ],
