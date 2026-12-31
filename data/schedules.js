@@ -1,6 +1,6 @@
 window.FANTASTICS_SCHEDULES = {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-30T10:59:48+09:00",
+  "last_updated": "2026-12-31T10:59:18+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
@@ -36,6 +36,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "生配信のアーカイブにも可愛いくしゃみしてる勇征くんみつけた!笑 / 2025.5.21 BEツアー解禁された時の配信",
       "description": "生配信のアーカイブにも可愛いくしゃみしてる勇征くんみつけた!笑\n2025.5.21 BEツアー解禁された時の配信\n#八木勇征\n#八木勇征はくしゃみまで可愛い\n#FLYWITHYOU #BE_FNT #FANTASTICS #ファンタ解禁あるとかないとか",
       "url": "https://x.com/na__fr/status/2137916863388786902"
+    },
+    {
+      "id": "7d3f0228f84c",
+      "title": "2026年2月12日にファンタが",
+      "date": "2026-02-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "生出演されたときの",
+      "description": "2026年2月12日にファンタが\n生出演されたときの\nダンシング〇〇\n(そうたくんのリフティング )の\n映像入ってました\n大樹くんと松本伊代さんの\nセンチメンタル・ジャーニーも\n1年間のまとめにファンタが入っていて嬉しいです\n来年も素敵な思い出できますように\n#DayDay .\n#FANTASTICS",
+      "url": "https://x.com/fanta_melody/status/2138173106179203192"
     },
     {
       "id": "24f7077b886d",
@@ -74,6 +93,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "2027\n5/22,23\nSPECIAL LIVE at\n#GMOアリーナさいたま\n#FANTASTICS\n「DAY DREAM」開催決定!\n宜しくお願い致します\nPROMISEツアーとは\nまた違った2日間にします。",
       "url": "https://x.com/sekai_official_/status/2137859873773887731"
+    },
+    {
+      "id": "0f72c2f4ca85",
+      "title": "FANTASTICS LIVE TOUR 2026",
+      "date": "2026-10-11",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "LIVE",
+      "source": "x",
+      "source_handle": "@fantastics_live",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "FANTASTICS LIVE TOUR 2026\n\"SUNFLOWER\"\n2026.10.11 FUKUI\n#サンフラワープロジェクト\n- Behind Photo\n#SF_FNT\n2026年素敵な思い出を\nありがとうございました\n#SUNFLOWER\n#FANTASTICS",
+      "url": "https://x.com/fantastics_live/status/2138107819182489779"
     },
     {
       "id": "2afd46bb5f8c",
@@ -1955,7 +1993,7 @@ window.FANTASTICS_SCHEDULES = {
       ],
       "details": "",
       "description": "14:25~ #中島颯太 出演\nフジテレビ「爆笑レッドカーペット 事前盛り上げ番組」\n[RADIO]",
-      "url": "https://x.com/fantastics_fext/status/2137547444540027088"
+      "url": "https://x.com/search?q=%28%23%E5%A0%80%E5%A4%8F%E5%96%9C%20OR%20%23%E6%9C%A8%E6%9D%91%E6%85%A7%E4%BA%BA%20OR%20%23%E5%85%AB%E6%9C%A8%E5%8B%87%E5%BE%81%20OR%20%23%E4%B8%AD%E5%B3%B6%E9%A2%AF%E5%A4%AA%29%20%28%E5%87%BA%E6%BC%94%20OR%20%E3%82%B2%E3%82%B9%E3%83%88%29%20-filter%3Aretweets&src=typed_query&f=live"
     },
     {
       "id": "e99719e378e9",
@@ -2148,6 +2186,25 @@ window.FANTASTICS_SCHEDULES = {
       "url": "https://x.com/encore_inf/status/2134453820298277330/photo/1"
     },
     {
+      "id": "66152bb6f36a",
+      "title": "『美的.com』",
+      "date": "2026-12-30",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "official",
+      "source_handle": "FANTASTICS FC",
+      "venue": "",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "",
+      "description": "『美的.com』\n「Make it Keito」※連載\n掲載:木村慧人",
+      "url": "https://www.biteki.com/3112791/"
+    },
+    {
       "id": "c82f06599621",
       "title": "GINGER プレゼントキャンペーン",
       "date": "2026-12-31",
@@ -2168,6 +2225,32 @@ window.FANTASTICS_SCHEDULES = {
       "details": "",
       "description": "/\nプレゼントキャンペーン!\n\\\n#澤本夏輝 さん #堀夏喜 さん #木村慧人 さん #中島颯太 さん (#FANTASTICS)のチェキを1名様にプレゼント!\n応募方法\n1 @GINGER_magazine をフォロー\n2 書籍やインタビューの感想をつけて、このポストを引用リポスト\n⏰12月31日(木)18:00まで",
       "url": "https://x.com/GINGER_magazine/status/2136386487218233728/photo/1"
+    },
+    {
+      "id": "4447b3e4014f",
+      "title": "FANTASTICS_DAYDREAM",
+      "date": "2026-12-31",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "世界",
+        "佐藤大樹",
+        "澤本夏輝",
+        "瀬口黎弥",
+        "堀夏喜",
+        "木村慧人",
+        "八木勇征",
+        "中島颯太"
+      ],
+      "details": "",
+      "description": "FANTASTICS、全国ツアー25公演完売!さいたまでスペシャルライブ2日間開催決定\n記事・写真の詳細はこちら\n@fantastics_fext @fantastics_live @sekai_official_ @taiki__official\n#FANTASTICS #FANTASTICS_DAYDREAM #世界 #佐藤大樹 #澤本夏輝 #瀬口黎弥 #堀夏喜 #木村慧人 #八木勇征 #中島颯太",
+      "url": "https://x.com/wwschannel/status/2138188879186604125"
     },
     {
       "id": "27ac25d7b523",
@@ -2282,6 +2365,25 @@ window.FANTASTICS_SCHEDULES = {
       "details": "12/29(火)の事前盛り上げ番組にも出演です",
       "description": "#FANTASTICS\n#中島颯太 くん\n1/2(土)\n『爆笑レッドカーペット』\nお正月 特番に颯太くん!\n12/29(火)の事前盛り上げ番組にも出演です",
       "url": "https://x.com/natsumi_LuvU/status/2137597722618372459"
+    },
+    {
+      "id": "46980a647f62",
+      "title": "buddix NEW YEAR'S ITEM",
+      "date": "2027-01-02",
+      "end_date": "",
+      "start_time": "12:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "OTHER",
+      "source": "x",
+      "source_handle": "@fantastics_fext",
+      "venue": "",
+      "members": [
+        "堀夏喜"
+      ],
+      "details": "",
+      "description": "*\nbuddix NEW YEAR'S ITEM\n2027.1.2(SAT)12:00 ON SALE\n*\n2027年も登場!\nディレクター・堀夏喜による“落書きアート”を\nプリントで表現した、NEW YEAR'S ITEM!\nぜひ、2027年の幕開けにゲットしてください!\n販売場所",
+      "url": "https://x.com/fantastics_fext/status/2138167997332426822"
     },
     {
       "id": "e1ebc9123338",
