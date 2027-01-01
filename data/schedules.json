@@ -1,6 +1,6 @@
 {
   "group": "FANTASTICS from EXILE TRIBE",
-  "last_updated": "2026-12-31T11:22:54+09:00",
+  "last_updated": "2027-01-01T12:21:44+09:00",
   "is_demo_data": false,
   "excluded_ids": [
     "005852b8af77",
@@ -1646,7 +1646,7 @@
         "全員"
       ],
       "details": "12/25(金)10時から、HMV&BOOKS onlineにて、",
-      "description": "/\nGL-9 FANTASTICS MUSEUM\nグッズEC販売決定!!\n\\\n12/25(金)10時から、HMV&BOOKS onlineにて、\n開催記念グッズの事後販売が決定いたしました\n販売期間\n12/25(金)10:00~1/11(月・祝)23:59\n先着順の販売となります。\n詳細はこちら\n#FANTASTICS\n@fantastics_fext",
+      "description": "/\nGL-9 FANTASTICS MUSEUM\nグッズEC販売決定!!\n\\\n12/25(金)10時から、HMV&BOOKS onlineにて、\n開催記念グッズの事後販売が決定いたしました\n販売期間\n12/25(金)10:00~1/11(月・祝)23:59\n先着順の販売となります。\n詳細はこちら\nhttps://\n60821114/\n...\n#FANTASTICS",
       "url": "https://x.com/GL9_FB/status/2135571230506021239"
     },
     {
@@ -2177,6 +2177,25 @@
       "url": "https://x.com/wwschannel/status/2138188879186604125"
     },
     {
+      "id": "e0d0316a6a78",
+      "title": "年末に素敵な八木勇征くんの表紙と、曲に込めた思いが伝わるインタビューをありがとうございました。",
+      "date": "2026-12-31",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "年末に素敵な八木勇征くんの表紙と、曲に込めた思いが伝わるインタビューをありがとうございました。\nまた来年もよろしくお願いします\n#八木勇征",
+      "url": "https://x.com/9BbrwKUf3JJNWrt/status/2138568039654383756"
+    },
+    {
       "id": "27ac25d7b523",
       "title": "TBS『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』",
       "date": "2026-12-31",
@@ -2232,6 +2251,82 @@
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "8ff9f764b14f",
+      "title": "やぎにゃんやぎにゃんってFANTASTIC NINEの時からゆってるけど、今日の配信は本間に猫だった もしやピカチュウやったんか?とも思い始めてる",
+      "date": "2027-01-01",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RELEASE",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "やぎにゃんやぎにゃんってFANTASTIC NINEの時からゆってるけど、今日の配信は本間に猫だった もしやピカチュウやったんか?とも思い始めてる\n#FANTASTICS\n#八木勇征 くん\n@yuseiyagi_YY",
+      "url": "https://x.com/a_k111008/status/2138714841993167160"
+    },
+    {
+      "id": "57973d226f4f",
+      "title": "YouTube『ユウセイ』",
+      "date": "2027-01-01",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "YouTube",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "第一話とメイキングとインタビューをYouTubeで拝見しました!\nこの先の展開が楽しみです\n#ユウセイ\n#八木勇征",
+      "url": "https://x.com/asasan22qq/status/2138817141919064081"
+    },
+    {
+      "id": "d02b91ffaf32",
+      "title": "ファンタ来るまでこのインタビュー見てた",
+      "date": "2027-01-01",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "ファンタ来るまでこのインタビュー見てた\n短髪ゆせが普通に語っててかわいー\n#八木勇征",
+      "url": "https://x.com/yusemi423/status/2138685703446028460"
+    },
+    {
+      "id": "88d0fb7171a0",
+      "title": "町田啓太",
+      "date": "2027-01-01",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "WEB",
+      "source": "x",
+      "source_handle": "X Tag检索",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "インタビューめちゃめちゃ楽しい\n3人とも聞き上手で終始ニコニコあたたかい空気感でほっこりするなぁ。\n#町田啓太 #細田佳央太 #八木勇征\n#DYNAMITEBOATRACE\n#マチダ教官物語 第1話",
+      "url": "https://x.com/mochi__paru/status/2138667299423101361"
     },
     {
       "id": "14a4968d94cf",
@@ -2725,6 +2820,25 @@
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週火曜日25:02~25:20\nテレビ朝日『ファンタスティックPARK』\n出演:FANTASTICS\n※一部地域を除く\n※関東ローカル",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "877277e8f406",
+      "title": "『+act.』",
+      "date": "2027-01-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -4685,6 +4799,25 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "02bf845fed53",
+      "title": "『+act.』",
+      "date": "2027-03-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "c2897ce3d148",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2027-03-13",
@@ -6417,6 +6550,25 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "55000e2117f0",
+      "title": "『+act.』",
+      "date": "2027-05-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "e3b05da49c4d",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-05-14",
@@ -6660,7 +6812,7 @@
         "全員"
       ],
       "details": "開場 16:00 / 開演 17:00",
-      "description": "『FANTASTICS SPECIAL LIVE 2027 \"DAYDREAM\"』 (日程)\n日程：2027-05-22\n開場 16:00 / 開演 17:00\n会場：日程・GMOアリーナさいたま(さいたまスーパーアリーナ)\n2027/5/22(土) 開場16:00 / 開演17:00\n2027/5/23(日) 開場15:00 / 開演16:00\n【会場】\nGMOアリーナさいたま(さいたまスーパーアリーナ)",
+      "description": "『FANTASTICS SPECIAL LIVE 2027 \"DAYDREAM\"』\n日程：2027-05-22\n開場 16:00 / 開演 17:00\n会場：GMOアリーナさいたま(さいたまスーパーアリーナ)\n2027/5/22(土) 開場16:00 / 開演17:00\n2027/5/23(日) 開場15:00 / 開演16:00\n【会場】\nGMOアリーナさいたま(さいたまスーパーアリーナ)",
       "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11365?ima=0000"
     },
     {
@@ -6698,7 +6850,7 @@
         "全員"
       ],
       "details": "開場 15:00 / 開演 16:00",
-      "description": "『FANTASTICS SPECIAL LIVE 2027 \"DAYDREAM\"』 (日程)\n日程：2027-05-23\n開場 15:00 / 開演 16:00\n会場：日程・GMOアリーナさいたま(さいたまスーパーアリーナ)\n2027/5/23(日) 開場15:00 / 開演16:00\n【会場】\nGMOアリーナさいたま(さいたまスーパーアリーナ)\n【チケット料金】",
+      "description": "『FANTASTICS SPECIAL LIVE 2027 \"DAYDREAM\"』\n日程：2027-05-23\n開場 15:00 / 開演 16:00\n会場：GMOアリーナさいたま(さいたまスーパーアリーナ)\n2027/5/23(日) 開場15:00 / 開演16:00\n【会場】\nGMOアリーナさいたま(さいたまスーパーアリーナ)\n【チケット料金】",
       "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11365?ima=0000"
     },
     {
@@ -8010,6 +8162,25 @@
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "fa348d6d5d71",
+      "title": "『+act.』",
+      "date": "2027-07-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -9666,6 +9837,25 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "b9679df38fb7",
+      "title": "『+act.』",
+      "date": "2027-09-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "9151f233672a",
       "title": "メ~テレ『ホリナツのカンムリ』",
       "date": "2027-09-14",
@@ -11281,6 +11471,25 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "2fc415ad1846",
+      "title": "『+act.』",
+      "date": "2027-11-12",
+      "end_date": "",
+      "start_time": "",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "隔月12日発売（自动展开至 2027 年）",
+      "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "3f55c7e8083f",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2027-11-13",
@@ -11718,22 +11927,60 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
-      "id": "1d814bad374d",
-      "title": "日本テレビ『DayDay.』",
-      "date": "2027-12-03",
+      "id": "7292855119e5",
+      "title": "『anan』2026/12/09号 No.2522増刊 スペシャルエディション",
+      "date": "2027-12-02",
       "end_date": "",
       "start_time": "",
       "end_time": "",
+      "timezone": "JST",
+      "category": "MAGAZINE",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "",
+      "description": "12/2(水)\n『anan』2026/12/09号 No.2522増刊 スペシャルエディション\n掲載:八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "40ee4f3d0598",
+      "title": "日本テレビ『DayDay.』",
+      "date": "2027-12-02",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "11:10",
       "timezone": "JST",
       "category": "TV",
       "source": "official",
       "source_handle": "EXILE TRIBE mobile",
       "venue": "日本テレビ",
       "members": [
-        "佐藤大樹"
+        "全員"
       ],
-      "details": "常规固定节目（自动展开至 2027 年）",
-      "description": "レギュラー・連載情報\n【テレビ】\n毎週月~木曜日9:00~11:10\n毎週金曜日9:00~10:25\n日本テレビ『DayDay.』\n出演:佐藤大樹\n※不定期レギュラーとして出演\n※出演日は決まり次第、お知らせします。\n※生放送\n※一部地域ではご覧いただけない場合があります。",
+      "details": "出演:FANTASTICS",
+      "description": "12/2(水)9:00~11:10\n日本テレビ『DayDay.』\n出演:FANTASTICS\n※『Echoes』をパフォーマンスします。",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "5fa5aa9d4da3",
+      "title": "フジテレビ系列『2026 FNS歌謡祭 第1夜』",
+      "date": "2027-12-02",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "23:18",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "フジテレビ",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICS",
+      "description": "12/2(水)18:30~23:18(一部地域を除く)\nフジテレビ系列『2026 FNS歌謡祭 第1夜』\n出演:FANTASTICS",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -11756,6 +12003,25 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "098b59ced4d3",
+      "title": "日本テレビ『MVP冠特番世界の&TEAM FANTASTICSにムチャブリカンペ』",
+      "date": "2027-12-03",
+      "end_date": "",
+      "start_time": "00:59",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "日本テレビ",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICS",
+      "description": "12/3(木)24:59~\n日本テレビ『MVP冠特番世界の&TEAM FANTASTICSにムチャブリカンペ』\n出演:FANTASTICS",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "467c9a550649",
       "title": "[山形] やまぎん県民ホール(山形県総合文化芸術館)『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 追加公演",
       "date": "2027-12-03",
@@ -11773,6 +12039,25 @@
       "details": "開場 17:45 / 開演 18:30 ★追加公演★",
       "description": "『FANTASTICS LIVE TOUR 2027 \"PROMISE\"』 ★追加公演★\n会場：[山形] やまぎん県民ホール(山形県総合文化芸術館)\n日程：2027-12-03　開場 17:45 / 開演 18:30\nチケット料金：全席指定 ￥12,100（税込）\n出演：FANTASTICS（全員）",
       "url": "https://fnt.exfamily.jp/s/ldh06/news/detail/11297?ima=0000"
+    },
+    {
+      "id": "61b58eb5c870",
+      "title": "読売テレビ・日本テレビ系『見取り図の間取り図ミステリー』",
+      "date": "2027-12-03",
+      "end_date": "",
+      "start_time": "22:00",
+      "end_time": "22:54",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "日本テレビ",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "出演:中島颯太",
+      "description": "12/3(木)22:00~22:54\n読売テレビ・日本テレビ系『見取り図の間取り図ミステリー』\n出演:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "5a48ad7bb841",
@@ -11813,6 +12098,46 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "66aa274d3c40",
+      "title": "J-WAVE 81.3 FM『offの日、どっちっち?』",
+      "date": "2027-12-04",
+      "end_date": "",
+      "start_time": "05:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "出演:中島颯太",
+      "description": "12/4(金)・12/18(金)5:00~\nJ-WAVE 81.3 FM『offの日、どっちっち?』\n出演:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "4eac67913d6e",
+      "title": "FM802『DESIGN YOUR FANTASTIC FUTURE』",
+      "date": "2027-12-04",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界",
+        "瀬口黎弥",
+        "中島颯太"
+      ],
+      "details": "出演:世界、瀬口黎弥、中島颯太",
+      "description": "12/4(金)20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:世界、瀬口黎弥、中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "cd0ec3cea5ce",
       "title": "TOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』",
       "date": "2027-12-05",
@@ -11849,6 +12174,124 @@
       "details": "",
       "description": "FANTASTICSデビュー日\n2027.11\n2028.01\nOFFICIAL SNS\ninstagram\nX\nYoutube\nTikTok\nMY PAGE\nログイン\n会員登録\n推奨環境\nプライバシーポリシー\n会員規約\n特定商取引法に基づく表記\nお問い合わせ\nクッキーの詳細\nJASRAC許諾番号\n第6709411275Y45037号\nNexTone 許諾番号\nID000008148",
       "url": "https://fnt.exfamily.jp/s/ldh06/page/schedule?ima=0000&date=2027-12-05"
+    },
+    {
+      "id": "5bcdf4b29b28",
+      "title": "、16:45~16:49",
+      "date": "2027-12-05",
+      "end_date": "",
+      "start_time": "08:54",
+      "end_time": "08:58",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "",
+      "description": "12/5(土)8:54~8:58、16:45~16:49",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "ba2fbb69b704",
+      "title": "YBSラジオ『ミュートレック』",
+      "date": "2027-12-05",
+      "end_date": "",
+      "start_time": "09:00",
+      "end_time": "11:59",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "澤本夏輝",
+        "堀夏喜"
+      ],
+      "details": "出演:澤本夏輝、堀夏喜 / ※コメント出演",
+      "description": "12/5(土)9:00~11:59\nYBSラジオ『ミュートレック』\n出演:澤本夏輝、堀夏喜\n※コメント出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "21cd98a56204",
+      "title": "FM福岡『Saturday Sonic Style』",
+      "date": "2027-12-05",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "20:30",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "澤本夏輝",
+        "堀夏喜"
+      ],
+      "details": "出演:澤本夏輝、堀夏喜 / ※コメント出演",
+      "description": "12/5(土)20:00~20:30\nFM福岡『Saturday Sonic Style』\n出演:澤本夏輝、堀夏喜\n※コメント出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "230b6ca0e4b1",
+      "title": "YBSラジオ『909 Weekly Tune』",
+      "date": "2027-12-06",
+      "end_date": "",
+      "start_time": "15:55",
+      "end_time": "15:58",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "澤本夏輝",
+        "堀夏喜"
+      ],
+      "details": "出演:澤本夏輝、堀夏喜 / ※コメント出演",
+      "description": "12/6(日)15:55~15:58、17:45~17:49\nYBSラジオ『909 Weekly Tune』\n出演:澤本夏輝、堀夏喜\n※コメント出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "efbfb9c08113",
+      "title": "NHK 大河ドラマ『豊臣兄弟!』",
+      "date": "2027-12-06",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "",
+      "timezone": "JST",
+      "category": "DRAMA",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "NHK",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "出演:中島颯太",
+      "description": "12/6(日)、12/13(日)20:00~\nNHK 大河ドラマ『豊臣兄弟!』\n出演:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "e1c180cdbf44",
+      "title": "FM NORTH WAVE『BRAND-NEW TUNE』",
+      "date": "2027-12-06",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "22:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "澤本夏輝",
+        "堀夏喜"
+      ],
+      "details": "出演:澤本夏輝、堀夏喜 / ※コメント出演予定",
+      "description": "12/6(日)20:00~22:00\nFM NORTH WAVE『BRAND-NEW TUNE』\n出演:澤本夏輝、堀夏喜\n※コメント出演予定",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
       "id": "cbe03cd5f7ab",
@@ -11927,6 +12370,204 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "7f4e372dac23",
+      "title": "FM滋賀(e-radio)『キャッチ!』",
+      "date": "2027-12-07",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "18:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界",
+        "中島颯太"
+      ],
+      "details": "出演:世界、中島颯太 / ※コメント出演",
+      "description": "12/7(月)14:00~18:00\nFM滋賀(e-radio)『キャッチ!』\n出演:世界、中島颯太\n※コメント出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "b900f5039931",
+      "title": "エフエム秋田『mix』",
+      "date": "2027-12-07",
+      "end_date": "",
+      "start_time": "15:00",
+      "end_time": "17:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "澤本夏輝",
+        "堀夏喜"
+      ],
+      "details": "出演:澤本夏輝、堀夏喜",
+      "description": "12/7(月)15:00~17:55\nエフエム秋田『mix』\n出演:澤本夏輝、堀夏喜",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "1b6f734e0afd",
+      "title": "FM徳島『T-Joint』",
+      "date": "2027-12-07",
+      "end_date": "",
+      "start_time": "16:00",
+      "end_time": "18:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人",
+        "八木勇征"
+      ],
+      "details": "出演:木村慧人、八木勇征",
+      "description": "12/7(月)16:00~18:55\nFM徳島『T-Joint』\n出演:木村慧人、八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "2bc92f8e67a4",
+      "title": "FM青森『ラジmott!』",
+      "date": "2027-12-07",
+      "end_date": "",
+      "start_time": "16:50",
+      "end_time": "18:54",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "瀬口黎弥",
+        "中島颯太"
+      ],
+      "details": "出演:瀬口黎弥、中島颯太",
+      "description": "12/7(月)16:50~18:54\nFM青森『ラジmott!』\n出演:瀬口黎弥、中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "bd1e09604bdf",
+      "title": "日本テレビ『有吉ゼミ』",
+      "date": "2027-12-07",
+      "end_date": "",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "日本テレビ",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "出演:佐藤大樹",
+      "description": "12/7(月)19:00~21:00\n日本テレビ『有吉ゼミ』\n出演:佐藤大樹\nTver:",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "5e6cecbc4b2c",
+      "title": "KBS京都『NO MUSIC, AINO LIFE』",
+      "date": "2027-12-07",
+      "end_date": "",
+      "start_time": "21:00",
+      "end_time": "21:20",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "佐藤大樹",
+        "八木勇征"
+      ],
+      "details": "出演:佐藤大樹、八木勇征",
+      "description": "12/7(月)21:00~21:20\nKBS京都『NO MUSIC, AINO LIFE』\n出演:佐藤大樹、八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "06fb6aac9cae",
+      "title": "RCCラジオ『ヨルノバ』",
+      "date": "2027-12-07",
+      "end_date": "",
+      "start_time": "21:00",
+      "end_time": "22:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界",
+        "中島颯太"
+      ],
+      "details": "出演:世界、中島颯太",
+      "description": "12/7(月)21:00~22:55\nRCCラジオ『ヨルノバ』\n出演:世界、中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "0975c8a198d6",
+      "title": "BAYFM『BRAND NEW HOT SHOT』",
+      "date": "2027-12-07",
+      "end_date": "2027-12-10",
+      "start_time": "22:54",
+      "end_time": "22:59",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICS / ※4日間コメント出演",
+      "description": "12/7(月)~12/10(木)22:54~22:59\nBAYFM『BRAND NEW HOT SHOT』\n出演:FANTASTICS\n※4日間コメント出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "7cd2c59e6a48",
+      "title": "山口放送(KRYラジオ)『KRY Morning Up』",
+      "date": "2027-12-08",
+      "end_date": "",
+      "start_time": "07:00",
+      "end_time": "11:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人",
+        "八木勇征"
+      ],
+      "details": "出演:木村慧人、八木勇征",
+      "description": "12/8(火)7:00~11:00\n山口放送(KRYラジオ)『KRY Morning Up』\n出演:木村慧人、八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "046dfcf6468d",
+      "title": "CBCラジオ『酒井直斗のラジノート』",
+      "date": "2027-12-09",
+      "end_date": "",
+      "start_time": "22:00",
+      "end_time": "24:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人",
+        "八木勇征"
+      ],
+      "details": "出演:木村慧人、八木勇征 / ※コメント出演",
+      "description": "12/9(水)22:00~24:00\nCBCラジオ『酒井直斗のラジノート』\n出演:木村慧人、八木勇征\n※コメント出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "1f9f8a7359cd",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-12-10",
@@ -11984,6 +12625,26 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "b7bc9affcff5",
+      "title": "エフエム山口『SPARKIN' MORNING』",
+      "date": "2027-12-10",
+      "end_date": "",
+      "start_time": "07:30",
+      "end_time": "11:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "澤本夏輝",
+        "堀夏喜"
+      ],
+      "details": "出演:澤本夏輝、堀夏喜",
+      "description": "12/10(木)7:30~11:00\nエフエム山口『SPARKIN' MORNING』\n出演:澤本夏輝、堀夏喜",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "ba27d85a8b16",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2027-12-11",
@@ -12000,6 +12661,66 @@
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週土曜日10:25~\nNST新潟総合テレビ『八千代コースター』\n出演:瀬口黎弥",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "4c697ac424cf",
+      "title": "山口放送(KRYラジオ)『お昼はZETTAIラジTIME』",
+      "date": "2027-12-11",
+      "end_date": "",
+      "start_time": "12:00",
+      "end_time": "16:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "木村慧人",
+        "八木勇征"
+      ],
+      "details": "出演:木村慧人、八木勇征",
+      "description": "12/11(金)12:00~16:00\n山口放送(KRYラジオ)『お昼はZETTAIラジTIME』\n出演:木村慧人、八木勇征",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "413797d11931",
+      "title": "FM熊本『FMK SOUNDS GREAT!』",
+      "date": "2027-12-11",
+      "end_date": "",
+      "start_time": "16:00",
+      "end_time": "18:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "瀬口黎弥",
+        "中島颯太"
+      ],
+      "details": "出演:瀬口黎弥、中島颯太",
+      "description": "12/11(金)16:00~18:55\nFM熊本『FMK SOUNDS GREAT!』\n出演:瀬口黎弥、中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "458c9915f7d9",
+      "title": "JOY FM『Super Friday DJ Pocky’s Radio Show! WEEKEND JAM』",
+      "date": "2027-12-11",
+      "end_date": "",
+      "start_time": "17:05",
+      "end_time": "19:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "瀬口黎弥",
+        "中島颯太"
+      ],
+      "details": "出演:瀬口黎弥、中島颯太",
+      "description": "12/11(金)17:05~19:00\nJOY FM『Super Friday DJ Pocky’s Radio Show! WEEKEND JAM』\n出演:瀬口黎弥、中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -12038,6 +12759,84 @@
       ],
       "details": "隔月12日発売（自动展开至 2027 年）",
       "description": "隔月12日発売\n『+act.』\n「+One」\n掲載:佐藤大樹",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "b2b8fc11db23",
+      "title": "レディオキューブFM三重『Welcome to Radio CUBE』",
+      "date": "2027-12-12",
+      "end_date": "",
+      "start_time": "13:55",
+      "end_time": "14:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "澤本夏輝",
+        "堀夏喜"
+      ],
+      "details": "出演:澤本夏輝、堀夏喜",
+      "description": "12/12(土)13:55~14:00\nレディオキューブFM三重『Welcome to Radio CUBE』\n出演:澤本夏輝、堀夏喜",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "0e3e8d6b2475",
+      "title": "FM FUJI『OWV佐野文哉 Saturday Summit』",
+      "date": "2027-12-12",
+      "end_date": "",
+      "start_time": "23:00",
+      "end_time": "23:30",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "瀬口黎弥",
+        "堀夏喜"
+      ],
+      "details": "出演:瀬口黎弥、堀夏喜",
+      "description": "12/12(土)、12/19(土)23:00~23:30\nFM FUJI『OWV佐野文哉 Saturday Summit』\n出演:瀬口黎弥、堀夏喜",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "d9352d8a3f25",
+      "title": "FM COCOLO『Got You OSAKA』",
+      "date": "2027-12-13",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "16:00",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "中島颯太"
+      ],
+      "details": "出演:中島颯太 / ※15:00台スタジオ生出演",
+      "description": "12/13(日)14:00~16:00\nFM COCOLO『Got You OSAKA』\n出演:中島颯太\n※15:00台スタジオ生出演\nリクエスト&メッセージ募集はこちら",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "78212cdc416f",
+      "title": "日本テレビ日テレジータス『八木勇征を振り向かせろ!全国高校サッカー選手権 優勝校徹底討論SP』",
+      "date": "2027-12-13",
+      "end_date": "",
+      "start_time": "20:00",
+      "end_time": "21:00",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "日本テレビ",
+      "members": [
+        "八木勇征"
+      ],
+      "details": "出演:八木勇征",
+      "description": "12/13(日)20:00~21:00\n日テレジータス『八木勇征を振り向かせろ!全国高校サッカー選手権 優勝校徹底討論SP』\n出演:八木勇征",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -12117,6 +12916,45 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "5eafc1eb1b3b",
+      "title": "TBS『CDTVライブ!ライブ!クリスマス LOVE SONG Fes.』",
+      "date": "2027-12-14",
+      "end_date": "",
+      "start_time": "18:30",
+      "end_time": "21:30",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "TBS",
+      "members": [
+        "世界",
+        "澤本夏輝"
+      ],
+      "details": "出演:世界、澤本夏輝 / ※「踊ってみた企画」に出演",
+      "description": "12/14(月)18:30~21:30\nTBS『CDTVライブ!ライブ!クリスマス LOVE SONG Fes.』\n出演:世界、澤本夏輝\n※「踊ってみた企画」に出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "24a8660f22e9",
+      "title": "フジテレビ『次から次へ、好きが溢れ出す。FOD SHOWCASE 黒崎くん&ホスト万葉集』",
+      "date": "2027-12-14",
+      "end_date": "",
+      "start_time": "24:45",
+      "end_time": "25:15",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "フジテレビ",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "出演:木村慧人",
+      "description": "12/14(月)24:45~25:15\nフジテレビ『次から次へ、好きが溢れ出す。FOD SHOWCASE 黒崎くん&ホスト万葉集』\n出演:木村慧人\n※関東ローカル",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "1c9665b3fa33",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-12-17",
@@ -12155,6 +12993,25 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "a2d2319059fb",
+      "title": "フジテレビ『NEXiT!!』",
+      "date": "2027-12-17",
+      "end_date": "",
+      "start_time": "24:45",
+      "end_time": "25:45",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "フジテレビ",
+      "members": [
+        "木村慧人"
+      ],
+      "details": "出演:木村慧人 / ※VTR出演",
+      "description": "12/17(木)24:45~25:45\nフジテレビ『NEXiT!!』\n出演:木村慧人\n※VTR出演\n※関東ローカル",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "eab191a224f5",
       "title": "NST新潟総合テレビ『八千代コースター』",
       "date": "2027-12-18",
@@ -12171,6 +13028,26 @@
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週土曜日10:25~\nNST新潟総合テレビ『八千代コースター』\n出演:瀬口黎弥",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "d720e9731438",
+      "title": "FM岩手『夕刊ラジオ』",
+      "date": "2027-12-18",
+      "end_date": "",
+      "start_time": "16:30",
+      "end_time": "18:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "瀬口黎弥",
+        "中島颯太"
+      ],
+      "details": "出演:瀬口黎弥、中島颯太",
+      "description": "12/18(金)16:30~18:55\nFM岩手『夕刊ラジオ』\n出演:瀬口黎弥、中島颯太",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -12288,6 +13165,25 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "4fce6fa11c09",
+      "title": "TOKYO FM『山崎怜奈の誰かに話したかったこと。』",
+      "date": "2027-12-23",
+      "end_date": "",
+      "start_time": "13:00",
+      "end_time": "14:55",
+      "timezone": "JST",
+      "category": "RADIO",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "世界"
+      ],
+      "details": "出演:世界 / ※生出演",
+      "description": "12/23(水)13:00~14:55\nTOKYO FM『山崎怜奈の誰かに話したかったこと。』\n出演:世界\n※生出演\nradiko:",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "5ae41f0336f7",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-12-24",
@@ -12345,6 +13241,25 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "11c33de527c0",
+      "title": "テレビ朝日系『ミュージックステーション SUPERLIVE 2026』",
+      "date": "2027-12-25",
+      "end_date": "",
+      "start_time": "16:30",
+      "end_time": "23:10",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "テレビ朝日",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICS",
+      "description": "12/25(金)16:30~23:10\nテレビ朝日系『ミュージックステーション SUPERLIVE 2026』\n出演:FANTASTICS",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "cb905a459a16",
       "title": "TOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』",
       "date": "2027-12-26",
@@ -12361,6 +13276,45 @@
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週日曜日13:00~13:30\nTOKYO FM ポッドキャスト『和田昌之と尾崎由香と世界のWADAX Radio』\n出演:世界\n※セミレギュラー出演",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "7261bf77625e",
+      "title": "TBS『ジョブチューン』",
+      "date": "2027-12-26",
+      "end_date": "",
+      "start_time": "17:21",
+      "end_time": "21:56",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "TBS",
+      "members": [
+        "佐藤大樹"
+      ],
+      "details": "出演:佐藤大樹",
+      "description": "12/26(土)17:21~21:56\nTBS『ジョブチューン』\n出演:佐藤大樹",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "b1d79cb466f7",
+      "title": "ミュージック・ジャパンTV『FANTASTICS スペシャル』",
+      "date": "2027-12-27",
+      "end_date": "",
+      "start_time": "14:00",
+      "end_time": "15:00",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "",
+      "members": [
+        "澤本夏輝",
+        "木村慧人"
+      ],
+      "details": "出演:澤本夏輝、木村慧人 / ※アンコール放送",
+      "description": "12/27(日)14:00~15:00\nミュージック・ジャパンTV『FANTASTICS スペシャル』\n出演:澤本夏輝、木村慧人\n※アンコール放送",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
@@ -12440,6 +13394,25 @@
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     },
     {
+      "id": "aa8531fc9291",
+      "title": "日本テレビ系『発表!今年イチバン聴いた歌 ~年間ミュージックアワード 2026~』",
+      "date": "2027-12-28",
+      "end_date": "",
+      "start_time": "17:30",
+      "end_time": "22:54",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "日本テレビ",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICS",
+      "description": "12/28(月)17:30~22:54\n日本テレビ系『発表!今年イチバン聴いた歌 ~年間ミュージックアワード 2026~』\n出演:FANTASTICS",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
       "id": "132e600263a5",
       "title": "日本テレビ『DayDay.』",
       "date": "2027-12-31",
@@ -12475,6 +13448,25 @@
       ],
       "details": "常规固定节目（自动展开至 2027 年）",
       "description": "毎週金曜日20:00~21:00\nFM802『DESIGN YOUR FANTASTIC FUTURE』\n出演:中島颯太",
+      "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
+    },
+    {
+      "id": "3fc736fd1ee2",
+      "title": "TBS『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』",
+      "date": "2027-12-31",
+      "end_date": "",
+      "start_time": "23:45",
+      "end_time": "29:00",
+      "timezone": "JST",
+      "category": "TV",
+      "source": "official",
+      "source_handle": "EXILE TRIBE mobile",
+      "venue": "TBS",
+      "members": [
+        "全員"
+      ],
+      "details": "出演:FANTASTICS、八木勇征 / ※世界は「踊ってみた企画」にも出演",
+      "description": "12/31(木)23:45~29:00\nTBS『CDTVライブ!ライブ!年越しカウントダウンFes.2026→2027』\n出演:FANTASTICS、八木勇征\n※世界は「踊ってみた企画」にも出演",
       "url": "https://m.tribe-m.jp/news/detail?news_id=55775"
     }
   ]
